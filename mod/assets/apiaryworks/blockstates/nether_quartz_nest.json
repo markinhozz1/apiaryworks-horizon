@@ -1,26 +1,7 @@
 {
-    "variants": {
-        "facing=down": {
-            "model": "apiaryworks:block/nest/nether_quartz_nest_vertical",
-            "x": 180
-        },
-        "facing=up": {
-            "model": "apiaryworks:block/nest/nether_quartz_nest_vertical"
-        },
-        "facing=north": {
-            "model": "apiaryworks:block/nest/nether_quartz_nest"
-        },
-        "facing=south": {
-            "model": "apiaryworks:block/nest/nether_quartz_nest",
-            "y": 180
-        },
-        "facing=west": {
-            "model": "apiaryworks:block/nest/nether_quartz_nest",
-            "y": 270
-        },
-        "facing=east": {
-            "model": "apiaryworks:block/nest/nether_quartz_nest",
-            "y": 90
-        }
+  "variants": {
+    "": {
+      "model": "apiaryworks:block/aw_nether_quartz_nest"
     }
+  }
 }

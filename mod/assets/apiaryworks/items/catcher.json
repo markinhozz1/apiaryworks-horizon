@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/catcher"
+    "model": "apiaryworks:block/aw_catcher"
   }
 }

@@ -1,9 +1,0 @@
-{
-  "parent": "apiaryworks:block/tinted_hive/maple/small_honey",
-  "textures": {
-    "back": "apiaryworks:block/advanced_beehive/tinted/maple/side_up",
-    "east": "apiaryworks:block/advanced_beehive/tinted/maple/side_up",
-    "front": "apiaryworks:block/advanced_beehive/tinted/maple/front_up",
-    "west": "apiaryworks:block/advanced_beehive/tinted/maple/side_up"
-  }
-}

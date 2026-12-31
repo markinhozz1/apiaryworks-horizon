@@ -1,9 +1,0 @@
-{
-  "parent": "apiaryworks:block/tinted_hive/wisteria/small",
-  "textures": {
-    "back": "apiaryworks:block/advanced_beehive/tinted/wisteria/side_up",
-    "east": "apiaryworks:block/advanced_beehive/tinted/wisteria/side_up",
-    "front": "apiaryworks:block/advanced_beehive/tinted/wisteria/front_up",
-    "west": "apiaryworks:block/advanced_beehive/tinted/wisteria/side_up"
-  }
-}

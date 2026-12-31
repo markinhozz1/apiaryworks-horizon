@@ -1,9 +1,0 @@
-{
-  "parent": "apiaryworks:block/tinted_hive/dead/small",
-  "textures": {
-    "bottom": "apiaryworks:block/advanced_beehive/tinted/dead/end_back",
-    "east": "apiaryworks:block/advanced_beehive/tinted/dead/side_left",
-    "top": "apiaryworks:block/advanced_beehive/tinted/dead/end_front",
-    "west": "apiaryworks:block/advanced_beehive/tinted/dead/side_right"
-  }
-}

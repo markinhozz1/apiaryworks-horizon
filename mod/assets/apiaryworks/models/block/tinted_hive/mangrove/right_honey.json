@@ -1,9 +1,0 @@
-{
-  "parent": "apiaryworks:block/tinted_hive/mangrove/small_honey",
-  "textures": {
-    "back": "apiaryworks:block/advanced_beehive/tinted/mangrove/side_right",
-    "bottom": "apiaryworks:block/advanced_beehive/tinted/mangrove/end_right",
-    "front": "apiaryworks:block/advanced_beehive/tinted/mangrove/front_left",
-    "top": "apiaryworks:block/advanced_beehive/tinted/mangrove/end_right"
-  }
-}

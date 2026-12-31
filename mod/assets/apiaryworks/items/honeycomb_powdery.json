@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/honeycomb_powdery"
+    "model": "apiaryworks:item/aw_honeycomb_powdery"
   }
 }

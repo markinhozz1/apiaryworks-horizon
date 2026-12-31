@@ -1,9 +1,0 @@
-{
-  "parent": "apiaryworks:block/tinted_hive/cherry/small",
-  "textures": {
-    "back": "apiaryworks:block/advanced_beehive/tinted/cherry/side_right",
-    "bottom": "apiaryworks:block/advanced_beehive/tinted/cherry/end_right",
-    "front": "apiaryworks:block/advanced_beehive/tinted/cherry/front_left",
-    "top": "apiaryworks:block/advanced_beehive/tinted/cherry/end_right"
-  }
-}

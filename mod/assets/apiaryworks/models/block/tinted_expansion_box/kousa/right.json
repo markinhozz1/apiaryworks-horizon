@@ -1,9 +1,0 @@
-{
-  "parent": "apiaryworks:block/tinted_expansion_box/kousa/small",
-  "textures": {
-    "back": "apiaryworks:block/advanced_beehive/tinted/kousa/side_left",
-    "bottom": "apiaryworks:block/advanced_beehive/tinted/kousa/end_left",
-    "front": "apiaryworks:block/advanced_beehive/tinted/kousa/side_right",
-    "top": "apiaryworks:block/advanced_beehive/tinted/kousa/end_left"
-  }
-}

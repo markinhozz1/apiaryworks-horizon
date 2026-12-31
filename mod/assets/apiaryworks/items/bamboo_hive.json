@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/bamboo_hive"
+    "model": "apiaryworks:block/aw_bamboo_hive"
   }
 }

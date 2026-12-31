@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/glowstone_nest"
+    "model": "apiaryworks:block/aw_glowstone_nest"
   }
 }

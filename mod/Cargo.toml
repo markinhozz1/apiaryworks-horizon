@@ -1,15 +1,15 @@
 [package]
 name = "apiaryworks"
-version = "13.13.0"
+version = "0.1.0"
 edition = "2024"
 publish = false
-description = "ApiaryWorks: automated resource-producing bees, advanced beehives, genetics, upgrades, centrifuges, breeding chambers, incubators, and gene indexers."
+description = "ApiaryWorks (Beta): a clean-room Rust/WASM beekeeping & honey automation mod for Horizon, inspired by Productive Bees."
 
 [package.metadata.horizon]
 sdk = "32847fd831fbc510add5a2596e3350a8df2d0790"
 
 [dependencies]
-productivebees-core = { path = "../crates/productivebees-core" }
+apiaryworks-core = { path = "../crates/apiaryworks-core" }
 horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
 
 [workspace]

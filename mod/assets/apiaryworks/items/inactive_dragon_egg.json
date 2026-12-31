@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/inactive_dragon_egg"
+    "model": "apiaryworks:block/aw_inactive_dragon_egg"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/comb_ghostly"
+    "model": "apiaryworks:block/aw_comb_ghostly"
   }
 }

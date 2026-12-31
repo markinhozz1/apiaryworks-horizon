@@ -1,9 +1,7 @@
 {
-    "variants": {
-        "": [
-            {
-                "model": "apiaryworks:block/breeding_chamber"
-            }
-        ]
+  "variants": {
+    "": {
+      "model": "apiaryworks:block/aw_breeding_chamber"
     }
+  }
 }

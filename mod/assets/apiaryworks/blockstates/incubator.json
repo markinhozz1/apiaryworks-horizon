@@ -1,9 +1,7 @@
 {
-    "variants": {
-        "": [
-            {
-                "model": "apiaryworks:block/incubator"
-            }
-        ]
+  "variants": {
+    "": {
+      "model": "apiaryworks:block/aw_incubator"
     }
+  }
 }

@@ -1,7 +1,7 @@
 {
-    "variants": {
-        "": {
-            "model": "apiaryworks:block/gene_indexer"
-        }
+  "variants": {
+    "": {
+      "model": "apiaryworks:block/aw_gene_indexer"
     }
+  }
 }

@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "productivebees-core"
-version = "13.13.0"
+name = "apiaryworks-core"
+version = "0.1.0"

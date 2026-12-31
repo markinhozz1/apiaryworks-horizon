@@ -1,10 +1,7 @@
 {
-    "variants": {
-        "running=false": {
-            "model": "apiaryworks:block/centrifuge/idle"
-        },
-        "running=true": {
-            "model": "apiaryworks:block/centrifuge/running"
-        }
+  "variants": {
+    "": {
+      "model": "apiaryworks:block/aw_centrifuge"
     }
+  }
 }

@@ -1,7 +1,7 @@
 {
-    "variants": {
-        "": {
-            "model": "apiaryworks:block/comb/configurable"
-        }
+  "variants": {
+    "": {
+      "model": "apiaryworks:block/aw_configurable_comb"
     }
+  }
 }

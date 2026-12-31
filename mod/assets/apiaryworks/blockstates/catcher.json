@@ -1,7 +1,7 @@
 {
-    "variants": {
-        "": {
-            "model": "apiaryworks:block/catcher"
-        }
+  "variants": {
+    "": {
+      "model": "apiaryworks:block/aw_catcher"
     }
+  }
 }

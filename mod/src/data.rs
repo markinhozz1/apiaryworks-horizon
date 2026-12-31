@@ -1,7 +1,7 @@
 //! `ItemStack` & `minecraft:custom_data` helpers for ApiaryWorks.
 
 use mod_api::{Compound, Host, Identifier, ItemStack, Tag};
-use productivebees_core::{BeeGenes, GeneGroup, MOD_ID};
+use apiaryworks_core::{BeeGenes, GeneGroup, MOD_ID};
 
 pub const CUSTOM_DATA_KEY: &str = "minecraft:custom_data";
 pub const KEY_BEE_TYPE: &str = "apiaryworks:bee_type";

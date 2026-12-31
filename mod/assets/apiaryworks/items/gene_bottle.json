@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/gene_bottle"
+    "model": "apiaryworks:item/aw_gene_bottle"
   }
 }

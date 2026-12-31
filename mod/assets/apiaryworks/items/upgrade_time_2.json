@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/upgrade_time_2"
+    "model": "apiaryworks:item/aw_upgrade_time_2"
   }
 }

@@ -1,7 +1,7 @@
 {
-    "variants": {
-        "": {
-            "model": "apiaryworks:block/wax_block"
-        }
+  "variants": {
+    "": {
+      "model": "apiaryworks:block/aw_wax_block"
     }
+  }
 }

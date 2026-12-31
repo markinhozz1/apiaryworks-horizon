@@ -1,8 +1,0 @@
-{
-    "parent": "block/orientable",
-    "textures": {
-        "top": "block/glowstone",
-        "front": "apiaryworks:block/nest/glowstone",
-        "side": "block/glowstone"
-    }
-}

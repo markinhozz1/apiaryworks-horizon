@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "apiaryworks:block/cryo_stasis"
+      "model": "apiaryworks:block/aw_cryo_stasis"
     }
   }
 }

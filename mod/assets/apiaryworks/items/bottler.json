@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/bottler"
+    "model": "apiaryworks:block/aw_bottler"
   }
 }

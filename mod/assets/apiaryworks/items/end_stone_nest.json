@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/end_stone_nest"
+    "model": "apiaryworks:block/aw_end_stone_nest"
   }
 }

@@ -1,12 +1,12 @@
 # ApiaryWorks
 
-> **Status: Beta (`v13.13.0-beta`)** — Automated resource-producing bees, advanced beehives, genetics, upgrades, centrifuges, breeding chambers, incubators, and gene indexers for the **Horizon** engine (`api = "0.2"`, WASM-compatible).
+> **Status: Beta (`v0.1.0`)** — Clean-room automated beekeeping & resource-production mod for the **Horizon** engine (`api = "0.2"`, WASM-compatible), inspired by Productive Bees.
 
 ---
 
 ## Overview
 
-**ApiaryWorks** brings deep apiculture and automated resource production to Horizon, written in Rust and styled with an original **Royal Teal & Copper-Amber** botanical apiary palette.
+**ApiaryWorks** brings deep apiculture and automated resource production to Horizon, written from scratch in Rust (`apiaryworks-core` + `apiaryworks` Horizon mod) with **100% original procedurally generated visuals** in a **Royal Teal & Copper-Amber** botanical apiary palette.
 
 - **88 blocks**: 11 wood-variant advanced beehives, 2 special hives (`bamboo_hive`, `dragon_egg_hive`), 26 biome nest blocks, 12 processing machines (`centrifuge`, `powered_centrifuge`, `heated_centrifuge`, `bottler`, `breeding_chamber`, `incubator`, `gene_indexer`, `catcher`, `honey_generator`, `feeder`, `cryo_stasis`, `jar_oak`), and utility/comb/petrified honey blocks.
 - **66 items (including 17 upgrades)**: Bee cages, honey treats, gene samples, tools, spawn eggs, and speed/productivity/block/range/simulation/filter upgrades.
@@ -15,7 +15,7 @@
 - **ApiaryWorks Almanac** in-game guide (`/aw guide`).
 - **27 worldgen nest feature definitions** (`27` configured features, `25` placed features).
 - **Autonomous bee & `bee_bomb` AI** with entity tick behavior.
-- **Original Royal Teal & Copper-Amber visual identity**: custom 256×256 RGBA icon (`mod/icon.png`) and **1,838** restyled textures (`1,837/1,837` visible PNGs uniquely transformed; `1` fully transparent `block/empty.png` preserved).
+- **100% original procedural artwork**: custom 256×256 RGBA icon (`mod/icon.png` via `scripts/generate_icon.py`) and **182 original `aw_*.png` textures** (`70,586 bytes` total, generated from scratch via `scripts/generate_original_assets.py` using Pillow only).
 
 ### Status: Beta / Known WASM Limitations
 
@@ -57,27 +57,31 @@ This release targets Horizon **`api = "0.2"`** and ships as a **WASM** `.hmod` (
 
 ## Building from Source
 
-Prerequisites: Rust toolchain and `cargo-horizon-mod`.
+Prerequisites: Rust toolchain, `cargo-horizon-mod`, and Python 3 with Pillow (only if regenerating assets).
 
 ```sh
 # Run unit tests for the core crate
 cargo test --workspace
 
+# (Optional) Regenerate original textures, models, blockstates, and lang files
+python scripts/generate_original_assets.py
+
 # Build the WASM .hmod package
 cargo-horizon-mod build --wasm
 
 # Validate the built artifact
-cargo-horizon-mod check --json
+cargo-horizon-mod check target/horizon-mod/apiaryworks.hmod --json
 ```
 
 ---
 
 ## Resumo em Português (Beta)
 
-**ApiaryWorks** (`v13.13.0-beta`) é um mod de apicultura automatizada e produção de recursos para a engine **Horizon** (`api = "0.2"`, compatível com WASM), com identidade visual original em **Royal Teal & Copper-Amber**.
+**ApiaryWorks** (`v0.1.0`) é um mod clean-room de apicultura automatizada e produção de recursos para a engine **Horizon** (`api = "0.2"`, compatível com WASM), inspirado em Productive Bees e com **arte procedural 100% original** em **Royal Teal & Copper-Amber**.
 
 - **88 blocos**, **66 itens** (incluindo **17 upgrades**), **432 abelhas configuráveis** (**59 ativas** por padrão) + **23 fixas**.
 - **Gene Indexer** de 104 slots, **12 menus**, **160 receitas**, guia **ApiaryWorks Almanac** (`/aw guide`) e **27 definições de ninhos de worldgen**.
+- **182 texturas originais `aw_*.png`** geradas por código (`scripts/generate_original_assets.py`).
 - **IA autônoma de abelhas e `bee_bomb`**.
 - **Nota de compatibilidade WASM**: em builds WASM (`api = "0.2"`), `register_feature_type` (exclusivo de builds nativas) é protegido com um no-op seguro; os JSONs de worldgen continuam empacotados no `.hmod`.
 - **Tradução incluída**: `en_us` e `pt_br`.

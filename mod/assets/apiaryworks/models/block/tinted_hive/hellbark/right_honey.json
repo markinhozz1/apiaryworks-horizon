@@ -1,9 +1,0 @@
-{
-  "parent": "apiaryworks:block/tinted_hive/hellbark/small_honey",
-  "textures": {
-    "back": "apiaryworks:block/advanced_beehive/tinted/hellbark/side_right",
-    "bottom": "apiaryworks:block/advanced_beehive/tinted/hellbark/end_right",
-    "front": "apiaryworks:block/advanced_beehive/tinted/hellbark/front_left",
-    "top": "apiaryworks:block/advanced_beehive/tinted/hellbark/end_right"
-  }
-}

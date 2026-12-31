@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/gray_petrified_honey"
+    "model": "apiaryworks:block/aw_gray_petrified_honey"
   }
 }

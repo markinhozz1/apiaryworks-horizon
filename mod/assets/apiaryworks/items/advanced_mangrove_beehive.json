@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/advanced_mangrove_beehive"
+    "model": "apiaryworks:block/aw_advanced_mangrove_beehive"
   }
 }

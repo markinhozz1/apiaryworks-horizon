@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/jar_oak"
+    "model": "apiaryworks:block/aw_jar_oak"
   }
 }

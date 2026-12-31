@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/snow_nest"
+    "model": "apiaryworks:block/aw_snow_nest"
   }
 }

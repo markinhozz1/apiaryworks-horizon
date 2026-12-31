@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "apiaryworks:block/aw_machine_top",
+    "front": "apiaryworks:block/aw_machine_powered_centrifuge_front",
+    "side": "apiaryworks:block/aw_machine_chassis"
+  }
+}

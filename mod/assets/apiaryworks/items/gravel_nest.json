@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/gravel_nest"
+    "model": "apiaryworks:block/aw_gravel_nest"
   }
 }

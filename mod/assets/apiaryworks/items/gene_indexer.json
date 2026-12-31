@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/gene_indexer"
+    "model": "apiaryworks:block/aw_gene_indexer"
   }
 }

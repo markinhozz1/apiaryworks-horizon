@@ -1,9 +1,0 @@
-{
-  "parent": "apiaryworks:block/tinted_hive/aspen/small",
-  "textures": {
-    "back": "apiaryworks:block/advanced_beehive/tinted/aspen/side_down",
-    "east": "apiaryworks:block/advanced_beehive/tinted/aspen/side_down",
-    "front": "apiaryworks:block/advanced_beehive/tinted/aspen/front_down",
-    "west": "apiaryworks:block/advanced_beehive/tinted/aspen/side_down"
-  }
-}

@@ -1,7 +1,7 @@
 {
-    "variants": {
-        "": {
-            "model": "apiaryworks:block/comb/milky"
-        }
+  "variants": {
+    "": {
+      "model": "apiaryworks:block/aw_comb_milky"
     }
+  }
 }

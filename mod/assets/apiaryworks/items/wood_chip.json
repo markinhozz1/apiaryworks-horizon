@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/wood_chip"
+    "model": "apiaryworks:item/aw_wood_chip"
   }
 }

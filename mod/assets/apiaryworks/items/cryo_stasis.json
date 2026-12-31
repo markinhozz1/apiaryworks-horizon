@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/cryo_stasis"
+    "model": "apiaryworks:block/aw_cryo_stasis"
   }
 }

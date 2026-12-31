@@ -1,9 +1,0 @@
-{
-  "parent": "apiaryworks:block/tinted_hive/magic/small_honey",
-  "textures": {
-    "back": "apiaryworks:block/advanced_beehive/tinted/magic/side_right",
-    "bottom": "apiaryworks:block/advanced_beehive/tinted/magic/end_right",
-    "front": "apiaryworks:block/advanced_beehive/tinted/magic/front_left",
-    "top": "apiaryworks:block/advanced_beehive/tinted/magic/end_right"
-  }
-}

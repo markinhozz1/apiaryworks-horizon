@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/feeder"
+    "model": "apiaryworks:block/aw_feeder"
   }
 }

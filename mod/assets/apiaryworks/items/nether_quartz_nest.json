@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/nether_quartz_nest"
+    "model": "apiaryworks:block/aw_nether_quartz_nest"
   }
 }

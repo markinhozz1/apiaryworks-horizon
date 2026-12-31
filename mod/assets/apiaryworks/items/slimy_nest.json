@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/slimy_nest"
+    "model": "apiaryworks:block/aw_slimy_nest"
   }
 }

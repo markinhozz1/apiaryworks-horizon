@@ -1,12 +1,12 @@
 id = "apiaryworks"
 name = "ApiaryWorks"
-version = "13.13.0"
-description = "ApiaryWorks: automated resource-producing bees, advanced beehives, genetics, upgrades, centrifuges, breeding chambers, incubators, and gene indexers."
+version = "0.1.0"
+description = "ApiaryWorks (Beta): a clean-room Rust/WASM beekeeping & honey automation mod for Horizon, inspired by Productive Bees."
 authors = ["ApiaryWorks"]
 api = "0.2"
 side = "both"
 capabilities = ["registries"]
 
 [wasm]
-sha512 = "7964738edc9aa031e5c15ea683f36ede5da1a959260a96fb605b1cf391a770b5bd81901b9b9c37a9512025826fbb6f235717319892d78aab95a62d936a355f7c"
+sha512 = "13fcb7060fe222d1f21a65134b875e88f209985ab151be7bb734821ed86fe508d3b1d28965eb5aadc4e8fb7eea33eca37c1e8be81ee760aefada3a2b302fa619"
 toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/advanced_cherry_beehive"
+    "model": "apiaryworks:block/aw_advanced_cherry_beehive"
   }
 }

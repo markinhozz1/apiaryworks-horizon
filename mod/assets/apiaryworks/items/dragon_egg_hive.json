@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/dragon_egg_hive"
+    "model": "apiaryworks:block/aw_dragon_egg_hive"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/heated_centrifuge"
+    "model": "apiaryworks:block/aw_heated_centrifuge"
   }
 }

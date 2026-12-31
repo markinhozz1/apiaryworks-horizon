@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/breeding_chamber"
+    "model": "apiaryworks:block/aw_breeding_chamber"
   }
 }

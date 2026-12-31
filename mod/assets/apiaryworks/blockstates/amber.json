@@ -1,19 +1,7 @@
 {
   "variants": {
-    "facing=north": {
-      "model": "apiaryworks:block/amber"
-    },
-    "facing=south": {
-      "model": "apiaryworks:block/amber",
-      "y": 180
-    },
-    "facing=west": {
-      "model": "apiaryworks:block/amber",
-      "y": 270
-    },
-    "facing=east": {
-      "model": "apiaryworks:block/amber",
-      "y": 90
+    "": {
+      "model": "apiaryworks:block/aw_amber"
     }
   }
 }

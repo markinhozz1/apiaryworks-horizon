@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/honey_generator"
+    "model": "apiaryworks:block/aw_honey_generator"
   }
 }

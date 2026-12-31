@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "apiaryworks:item/aw_egg_ashy_mining_bee"
+  }
+}

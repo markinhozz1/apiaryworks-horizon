@@ -17,7 +17,7 @@ use mod_api::{
     BlockUpdateFlags, EntitySpawn, GeneralEntityCategory, GeneralSavePolicy, LevelRef, Registrar,
     ServerHost, SpawnBody,
 };
-use productivebees_core::{
+use apiaryworks_core::{
     ALL_FIXED_BEES, BeeDef, MOD_ID, MiniRng, NUMBER_OF_BEES_PER_BOMB, find_bee,
     find_block_conversion, find_item_conversion, matches_flower,
 };
@@ -434,7 +434,7 @@ fn tick_bee(host: &mut dyn ServerHost, dimension: &str, kind: &str, entity_id: u
         }
     }
 
-    // Periodic block & item conversion checks via `productivebees_core`.
+    // Periodic block & item conversion checks via `apiaryworks_core`.
     if should_convert {
         try_block_conversion(host, level, block_pos, &species, rand_val);
         try_item_conversion(host, level, pos, &species, rand_val);

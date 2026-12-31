@@ -2,7 +2,7 @@
 //! and in-game Bee Catalog Guide rendered via `host.mod_screen_open`.
 
 use mod_api::{ClientHost, DrawContext, Text};
-use productivebees_core::{
+use apiaryworks_core::{
     CONFIGURABLE_BEES, GENE_INDEXER_SLOTS, GeneGroup, UPGRADE_ITEMS, find_bee,
     find_breeding_recipe, find_hive_produce,
 };

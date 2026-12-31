@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/spawn_egg_quarry_bee"
+    "model": "apiaryworks:item/aw_spawn_egg_quarry_bee"
   }
 }

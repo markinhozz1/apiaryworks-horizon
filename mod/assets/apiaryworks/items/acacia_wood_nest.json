@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/acacia_wood_nest"
+    "model": "apiaryworks:block/aw_acacia_wood_nest"
   }
 }

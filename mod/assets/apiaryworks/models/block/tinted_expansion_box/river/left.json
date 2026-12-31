@@ -1,9 +1,0 @@
-{
-  "parent": "apiaryworks:block/tinted_expansion_box/river/small",
-  "textures": {
-    "back": "apiaryworks:block/advanced_beehive/tinted/river/side_right",
-    "bottom": "apiaryworks:block/advanced_beehive/tinted/river/end_right",
-    "front": "apiaryworks:block/advanced_beehive/tinted/river/side_left",
-    "top": "apiaryworks:block/advanced_beehive/tinted/river/end_right"
-  }
-}

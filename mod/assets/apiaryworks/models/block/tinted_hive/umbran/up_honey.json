@@ -1,9 +1,0 @@
-{
-  "parent": "apiaryworks:block/tinted_hive/umbran/small_honey",
-  "textures": {
-    "back": "apiaryworks:block/advanced_beehive/tinted/umbran/side_up",
-    "east": "apiaryworks:block/advanced_beehive/tinted/umbran/side_up",
-    "front": "apiaryworks:block/advanced_beehive/tinted/umbran/front_up",
-    "west": "apiaryworks:block/advanced_beehive/tinted/umbran/side_up"
-  }
-}

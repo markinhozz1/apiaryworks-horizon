@@ -1,7 +1,0 @@
-{
-    "parent": "apiaryworks:block/nest/wood_nest_tinted",
-    "textures": {
-        "end": "block/oak_log_top",
-        "side": "block/oak_log"
-    }
-}

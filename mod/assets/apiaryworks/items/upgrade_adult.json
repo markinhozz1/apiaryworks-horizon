@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/upgrade_adult"
+    "model": "apiaryworks:item/aw_upgrade_adult"
   }
 }

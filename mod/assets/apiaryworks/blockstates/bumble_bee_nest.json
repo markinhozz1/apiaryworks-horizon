@@ -1,7 +1,7 @@
 {
-    "variants": {
-        "": {
-            "model": "apiaryworks:block/nest/bumble_bee_nest"
-        }
+  "variants": {
+    "": {
+      "model": "apiaryworks:block/aw_bumble_bee_nest"
     }
+  }
 }

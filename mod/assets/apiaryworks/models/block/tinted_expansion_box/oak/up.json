@@ -1,9 +1,0 @@
-{
-  "parent": "apiaryworks:block/tinted_expansion_box/oak/small",
-  "textures": {
-    "back": "apiaryworks:block/advanced_beehive/tinted/oak/side_down",
-    "east": "apiaryworks:block/advanced_beehive/tinted/oak/side_down",
-    "front": "apiaryworks:block/advanced_beehive/tinted/oak/side_down",
-    "west": "apiaryworks:block/advanced_beehive/tinted/oak/side_down"
-  }
-}

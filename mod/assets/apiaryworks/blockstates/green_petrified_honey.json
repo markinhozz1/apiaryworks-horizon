@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "apiaryworks:block/petrified_honey/green"
+      "model": "apiaryworks:block/aw_green_petrified_honey"
     }
   }
 }

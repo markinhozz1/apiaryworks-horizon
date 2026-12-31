@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/configurable_comb"
+    "model": "apiaryworks:block/aw_configurable_comb"
   }
 }

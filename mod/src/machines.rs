@@ -2,7 +2,7 @@
 
 use crate::data::{insert_into_range, read_bee_genes, read_bee_type, read_gene_group, shrink_slot};
 use mod_api::{Host, ItemStack};
-use productivebees_core::{
+use apiaryworks_core::{
     BREEDING_CHAMBER_ENERGY_CAPACITY, BREEDING_CHAMBER_INV_SLOTS, BREEDING_CHAMBER_POWER_USE,
     BREEDING_CHAMBER_PROCESSING_TIME, BeeGenes, BeehiveState, CENTRIFUGE_FLUID_CAPACITY,
     CENTRIFUGE_INV_SLOTS, CENTRIFUGE_POWERED_PROCESSING_TIME, CENTRIFUGE_POWER_USE,
@@ -92,7 +92,7 @@ pub fn tick_beehive(
 
         // Gene sampler upgrade chance
         if upg.gene_sampler > 0 && rng.next_f32() < upg.sampler_chance() {
-            let gg = productivebees_core::BeeGenes::sample_type_gene(&species);
+            let gg = apiaryworks_core::BeeGenes::sample_type_gene(&species);
             if let Some(gs) = crate::data::make_gene_item(host, &gg, 1) {
                 for slot in items.iter_mut().take(10) {
                     if slot.is_none() {
@@ -215,7 +215,7 @@ pub fn tick_bottler(
     items: &mut [Option<ItemStack>],
     st: &mut EnergyFluidState,
 ) -> bool {
-    st.max_fluid_mb = productivebees_core::BOTTLER_FLUID_CAPACITY;
+    st.max_fluid_mb = apiaryworks_core::BOTTLER_FLUID_CAPACITY;
     // Drain honey bucket/bottle from slot 11 into internal tank
     if let Some(in_id) = items.get(11).and_then(|s| s.as_ref()).map(|s| s.item().id(host)) {
         if in_id == "apiaryworks:honey_bucket" && st.max_fluid_mb - st.fluid_mb >= HONEY_BLOCK_MB {

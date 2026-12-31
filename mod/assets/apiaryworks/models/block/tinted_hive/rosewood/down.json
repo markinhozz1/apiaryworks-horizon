@@ -1,9 +1,0 @@
-{
-  "parent": "apiaryworks:block/tinted_hive/rosewood/small",
-  "textures": {
-    "back": "apiaryworks:block/advanced_beehive/tinted/rosewood/side_down",
-    "east": "apiaryworks:block/advanced_beehive/tinted/rosewood/side_down",
-    "front": "apiaryworks:block/advanced_beehive/tinted/rosewood/front_down",
-    "west": "apiaryworks:block/advanced_beehive/tinted/rosewood/side_down"
-  }
-}

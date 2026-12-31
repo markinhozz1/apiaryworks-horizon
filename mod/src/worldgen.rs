@@ -1,4 +1,4 @@
-//! Worldgen nest feature registry for ApiaryWorks (`productivebees_core::MOD_ID`).
+//! Worldgen nest feature registry for ApiaryWorks (`apiaryworks_core::MOD_ID`).
 //!
 //! Registers all 27 solitary & dimension nest features mirroring the original
 //! `data/<ns>/worldgen/configured_feature/*.json` definitions across Overworld,
@@ -87,7 +87,7 @@ pub const FEATURE_NAMES: &[&str] = &[
     "warped_fungus_bees_grown",
 ];
 
-/// All 27 nest feature specifications derived from the original JAR.
+/// All 27 nest feature specifications for ApiaryWorks worldgen.
 pub const FEATURE_SPECS: &[NestFeatureSpec] = &[
     NestFeatureSpec {
         feature_id: "oak_wood_nest",
@@ -306,7 +306,7 @@ pub fn feature_specs() -> &'static [NestFeatureSpec] {
 /// Register all 27 nest worldgen features on `registrar`.
 ///
 /// On native targets this calls `registrar.register_feature_type` for each
-/// feature under `productivebees_core::MOD_ID`. On `wasm32` this is a no-op
+/// feature under `apiaryworks_core::MOD_ID`. On `wasm32` this is a no-op
 /// because Horizon SDK `32847fd` rejects `add_feature_type` in WASM mods.
 pub fn register(registrar: &mut dyn Registrar) {
     #[cfg(not(target_arch = "wasm32"))]
@@ -323,7 +323,7 @@ pub fn register(registrar: &mut dyn Registrar) {
 mod native {
     use super::{FEATURE_SPECS, NestFeatureSpec, NestPlacement};
     use mod_api::{BlockKey, BlockUpdateFlags, FeatureContext, FeatureError, FeatureType, Registrar};
-    use productivebees_core::MOD_ID;
+    use apiaryworks_core::MOD_ID;
     use std::sync::OnceLock;
 
     const CARDINAL_OFFSETS: &[[i32; 3]] = &[

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/sugarbag_nest"
+    "model": "apiaryworks:block/aw_sugarbag_nest"
   }
 }

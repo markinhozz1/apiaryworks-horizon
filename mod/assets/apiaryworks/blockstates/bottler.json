@@ -1,10 +1,7 @@
 {
-    "variants": {
-        "has_bottle=false": {
-            "model": "apiaryworks:block/bottler/empty"
-        },
-        "has_bottle=true": {
-            "model": "apiaryworks:block/bottler/empty"
-        }
+  "variants": {
+    "": {
+      "model": "apiaryworks:block/aw_bottler"
     }
+  }
 }

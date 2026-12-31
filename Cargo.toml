@@ -1,5 +1,5 @@
 [workspace]
 resolver = "2"
 members = [
-    "crates/productivebees-core",
+    "crates/apiaryworks-core",
 ]

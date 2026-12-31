@@ -1,9 +1,0 @@
-{
-  "parent": "apiaryworks:block/tinted_expansion_box/jungle/small",
-  "textures": {
-    "bottom": "apiaryworks:block/advanced_beehive/tinted/jungle/end_front",
-    "east": "apiaryworks:block/advanced_beehive/tinted/jungle/side_right",
-    "top": "apiaryworks:block/advanced_beehive/tinted/jungle/end_back",
-    "west": "apiaryworks:block/advanced_beehive/tinted/jungle/side_left"
-  }
-}

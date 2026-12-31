@@ -1,7 +1,6 @@
 //! Horizon WASM implementation of ApiaryWorks (`apiaryworks`).
 //!
-//! Full-scope port derived from `productivebees-1.21.1-13.13.0.jar` and embedded
-//! `productivelib-1.21.1-0.2.0.jar`:
+//! Clean-room Rust/WASM beekeeping & honey automation mod for Horizon, inspired by Productive Bees:
 //! - 88 blocks (11 vanilla wood advanced beehives, 11 expansion boxes, 26 solitary/special nests,
 //!   12 machines, 28 utility/decorative blocks including 16 dyed petrified honey variants).
 //! - 49 core items + 17 upgrades (`upgrade_base` + all 16 upgrades, self-contained under `apiaryworks:`).
@@ -33,7 +32,7 @@ use mod_api::{
     ServerTickEvent, ServerTickPhase, SpawnBody, Text, UseItemOnBlockEvent, UseWithoutItemEvent,
     WorldLifecycleEvent, WorldPhase,
 };
-use productivebees_core::{
+use apiaryworks_core::{
     ALL_FIXED_BEES, BOTTLER_FLUID_CAPACITY, BOTTLER_INV_SLOTS, BREEDING_CHAMBER_INV_SLOTS,
     BREEDING_CHAMBER_UPG_SLOTS, BeeGenes, CATCHER_INV_SLOTS, CATCHER_UPG_SLOTS,
     CENTRIFUGE_FLUID_CAPACITY, CENTRIFUGE_INV_SLOTS, CENTRIFUGE_UPG_SLOTS, CONFIGURABLE_BEES,
@@ -1148,7 +1147,7 @@ impl BlockEntityPart for HiveBe {
                 rt.dirty = true;
             }
             let upg = machines::read_upgrades(host, &event.entity.items, 12);
-            let req = upg.apply_time_bonus(productivebees_core::TIME_IN_HIVE).max(1);
+            let req = upg.apply_time_bonus(apiaryworks_core::TIME_IN_HIVE).max(1);
             let pct = ((hive.progress_ticks as u64 * 100) / req as u64).min(100) as i32;
             (ch, pct, hive.bees.len(), hive.max_bees())
         });

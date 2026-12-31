@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/upgrade_pollen_sieve"
+    "model": "apiaryworks:item/aw_upgrade_pollen_sieve"
   }
 }

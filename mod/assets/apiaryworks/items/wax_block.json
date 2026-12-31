@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/wax_block"
+    "model": "apiaryworks:block/aw_wax_block"
   }
 }

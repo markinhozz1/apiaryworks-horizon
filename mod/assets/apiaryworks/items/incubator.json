@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "apiaryworks:item/incubator"
+    "model": "apiaryworks:block/aw_incubator"
   }
 }

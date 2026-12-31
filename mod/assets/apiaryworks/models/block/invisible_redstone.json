@@ -1,7 +1,0 @@
-{
-    "textures": {
-        "particle": "minecraft:block/redstone_block"
-    },
-    "render_type": "cutout"
-}
-

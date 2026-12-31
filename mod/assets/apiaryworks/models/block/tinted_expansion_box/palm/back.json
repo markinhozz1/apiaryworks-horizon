@@ -1,9 +1,0 @@
-{
-  "parent": "apiaryworks:block/tinted_expansion_box/palm/small",
-  "textures": {
-    "bottom": "apiaryworks:block/advanced_beehive/tinted/palm/end_front",
-    "east": "apiaryworks:block/advanced_beehive/tinted/palm/side_right",
-    "top": "apiaryworks:block/advanced_beehive/tinted/palm/end_back",
-    "west": "apiaryworks:block/advanced_beehive/tinted/palm/side_left"
-  }
-}

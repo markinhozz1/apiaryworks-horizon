@@ -1,7 +1,7 @@
 {
-    "variants": {
-        "": {
-            "model": "apiaryworks:block/quartz_netherrack"
-        }
+  "variants": {
+    "": {
+      "model": "apiaryworks:block/aw_quartz_netherrack"
     }
+  }
 }

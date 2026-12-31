@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "apiaryworks:block/aw_quartz_netherrack"
+  }
+}

@@ -1,7 +1,7 @@
 {
-    "variants": {
-        "": {
-            "model": "apiaryworks:block/comb/ghostly"
-        }
+  "variants": {
+    "": {
+      "model": "apiaryworks:block/aw_comb_ghostly"
     }
+  }
 }

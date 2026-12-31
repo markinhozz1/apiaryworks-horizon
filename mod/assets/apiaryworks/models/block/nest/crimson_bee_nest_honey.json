@@ -1,6 +1,0 @@
-{
-  "parent": "apiaryworks:block/nest/crimson_bee_nest",
-  "textures": {
-    "front": "apiaryworks:block/nest/crimson_bee_nest_front_honey"
-  }
-}
