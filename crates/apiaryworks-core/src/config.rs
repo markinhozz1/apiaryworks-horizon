@@ -4,57 +4,57 @@ pub const MOD_ID: &str = "apiaryworks";
 pub const MOD_VERSION: &str = "0.1.0";
 
 // General
-pub const HIVE_TICK_RATE: u32 = 1500;
-pub const TIME_IN_HIVE: u32 = 4800;
-pub const CENTRIFUGE_PROCESSING_TIME: u32 = 300;
-pub const CENTRIFUGE_POWERED_PROCESSING_TIME: u32 = 100;
+pub const HIVE_TICK_RATE: u32 = 1200;
+pub const TIME_IN_HIVE: u32 = 3600;
+pub const CENTRIFUGE_PROCESSING_TIME: u32 = 240;
+pub const CENTRIFUGE_POWERED_PROCESSING_TIME: u32 = 80;
 pub const CENTRIFUGE_POWER_USE: u32 = 10;
-pub const INCUBATOR_PROCESSING_TIME: u32 = 3600;
+pub const INCUBATOR_PROCESSING_TIME: u32 = 2400;
 pub const INCUBATOR_POWER_USE: u32 = 10;
 pub const INCUBATOR_TREAT_USE: u32 = 20;
-pub const BREEDING_CHAMBER_PROCESSING_TIME: u32 = 6000;
+pub const BREEDING_CHAMBER_PROCESSING_TIME: u32 = 4000;
 pub const BREEDING_CHAMBER_POWER_USE: u32 = 50;
-pub const GENERATOR_POWER_GEN: u32 = 60;
+pub const GENERATOR_POWER_GEN: u32 = 80;
 pub const GENERATOR_HONEY_USE: u32 = 2;
-pub const NUMBER_OF_BEES_PER_BOMB: usize = 10;
-pub const NEST_LOCATOR_DISTANCE: i32 = 100;
-pub const NEST_SPAWN_COOLDOWN: u32 = 24000;
+pub const NUMBER_OF_BEES_PER_BOMB: usize = 8;
+pub const NEST_LOCATOR_DISTANCE: i32 = 96;
+pub const NEST_SPAWN_COOLDOWN: u32 = 18000;
 pub const CENTRIFUGE_HOPPER_MODE: bool = true;
 pub const CENTRIFUGE_FLUID_SHARING: bool = true;
 
 // Bees & Attributes
 pub const ALLOW_BEE_SIMULATION: bool = true;
 pub const ALLOW_BEE_BREEDING: bool = true;
-pub const SPAWN_UNDEAD_BEES_CHANCE: f32 = 0.05;
+pub const SPAWN_UNDEAD_BEES_CHANCE: f32 = 0.04;
 pub const DEAD_BEE_CONVERT_CHANCE: f32 = 0.03;
 pub const SUGARBAG_BEE_CHANCE: f32 = 0.02;
-pub const CUPID_BEE_ANIMALS_PER_POLLINATION: usize = 5;
-pub const CUPID_BEE_ANIMAL_DENSITY: usize = 20;
+pub const CUPID_BEE_ANIMALS_PER_POLLINATION: usize = 4;
+pub const CUPID_BEE_ANIMAL_DENSITY: usize = 18;
 pub const CUCKOO_SPAWN_COUNT: usize = 2;
-pub const KAMIKAZ_BEE_CHANCE: f32 = 0.3;
-pub const LEASHED_TICKS: u32 = 1337;
-pub const EFFECT_TICKS: u32 = 2337;
+pub const KAMIKAZ_BEE_CHANCE: f32 = 0.25;
+pub const LEASHED_TICKS: u32 = 1200;
+pub const EFFECT_TICKS: u32 = 2400;
 pub const DAMAGE_CHANCE: f32 = 0.1;
 pub const TOLERANCE_CHANCE: f32 = 0.1;
 pub const BEHAVIOR_CHANCE: f32 = 0.1;
 pub const GENE_EXTRACT_CHANCE: f32 = 1.0;
-pub const TYPE_GENE_PURITY: u8 = 33;
+pub const TYPE_GENE_PURITY: u8 = 35;
 
 // Hive Upgrades
-pub const UPGRADE_TIME_BONUS: f32 = 0.15;
-pub const UPGRADE_PRODUCTIVITY_1: f32 = 1.2;
-pub const UPGRADE_PRODUCTIVITY_2: f32 = 1.5;
-pub const UPGRADE_PRODUCTIVITY_3: f32 = 2.0;
-pub const UPGRADE_PRODUCTIVITY_4: f32 = 2.6;
-pub const UPGRADE_BREEDING_CHANCE: f32 = 0.05;
+pub const UPGRADE_TIME_BONUS: f32 = 0.20;
+pub const UPGRADE_PRODUCTIVITY_1: f32 = 1.25;
+pub const UPGRADE_PRODUCTIVITY_2: f32 = 1.6;
+pub const UPGRADE_PRODUCTIVITY_3: f32 = 2.1;
+pub const UPGRADE_PRODUCTIVITY_4: f32 = 2.8;
+pub const UPGRADE_BREEDING_CHANCE: f32 = 0.06;
 pub const UPGRADE_BREEDING_MAX_NEARBY: usize = 10;
-pub const UPGRADE_SAMPLER_CHANCE: f32 = 0.05;
+pub const UPGRADE_SAMPLER_CHANCE: f32 = 0.06;
 pub const UPGRADE_STABILITY_CHANCE_INCREASE: f32 = 0.15;
 
 // Worldgen
 pub const TREE_GROW_NEST_CHANCE: f32 = 0.02;
 
-// Capacities (from BlockEntity constructors)
+// Capacities
 pub const HIVE_INV_SLOTS: usize = 12;
 pub const HIVE_UPG_SLOTS: usize = 4;
 pub const HIVE_BASE_MAX_BEES: usize = 3;

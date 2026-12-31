@@ -159,42 +159,50 @@ mod tests {
 
     #[test]
     fn catalog_integrity() {
-        assert!(CONFIGURABLE_BEES.len() >= 400, "expected 400+ configurable bees");
+        assert_eq!(CONFIGURABLE_BEES.len(), 48, "expected 48 original ApiaryWorks bees");
+        assert!(CONFIGURABLE_BEES.iter().all(|b| b.active_default));
         assert_eq!(ALL_FIXED_BEES.len(), 23);
         assert_eq!(UPGRADE_ITEMS.len(), 17);
-        assert!(HIVE_PRODUCE_RECIPES.len() >= 400);
-        assert!(CENTRIFUGE_RECIPES.len() >= 300);
-        assert!(BREEDING_RECIPES.len() >= 100);
-        assert!(CONVERSION_RECIPES.len() >= 100);
-        assert!(BOTTLER_RECIPES.len() >= 5);
-        assert!(SPAWNING_RECIPES.len() >= 30);
+        assert_eq!(HIVE_PRODUCE_RECIPES.len(), 71);
+        assert_eq!(CENTRIFUGE_RECIPES.len(), 49);
+        assert_eq!(BREEDING_RECIPES.len(), 32);
+        assert_eq!(CONVERSION_RECIPES.len(), 24);
+        assert_eq!(BLOCK_CONVERSION_RECIPES.len(), 10);
+        assert_eq!(ITEM_CONVERSION_RECIPES.len(), 6);
+        assert_eq!(BOTTLER_RECIPES.len(), 5);
+        assert_eq!(SPAWNING_RECIPES.len(), NEST_BLOCKS.len());
+        assert_eq!(FISHING_BEES.len(), 5);
 
         let iron = find_bee("iron").expect("iron bee");
         assert!(iron.active_default);
-        let diamond = find_bee("apiaryworks:diamond").expect("diamond bee");
-        assert!(diamond.active_default);
+        let royal = find_bee("apiaryworks:royal_teal").expect("royal_teal bee");
+        assert!(royal.active_default);
         let ender = find_bee("ender").expect("ender bee");
         assert!(ender.has_flag(BeeDef::FLAG_TELEPORTING));
-        let drac = find_bee("draconic").expect("draconic bee");
-        assert!(drac.has_flag(BeeDef::FLAG_DRACONIC));
+        let star = find_bee("starlight").expect("starlight bee");
+        assert!(star.has_flag(BeeDef::FLAG_DRACONIC));
         assert!(find_centrifuge_recipe("apiaryworks:configurable_honeycomb", "iron").is_some());
-        assert!(find_breeding_recipe("crystalline", "ashy_mining_bee").is_some());
+        assert!(find_centrifuge_recipe("minecraft:honeycomb", "").is_some());
+        assert!(find_breeding_recipe("copper", "brasswork").is_some());
         assert!(find_bottler_recipe("minecraft:glass_bottle").is_some());
     }
 
     #[test]
     fn config_defaults() {
-        assert_eq!(HIVE_TICK_RATE, 1500);
-        assert_eq!(TIME_IN_HIVE, 4800);
-        assert_eq!(CENTRIFUGE_PROCESSING_TIME, 300);
-        assert_eq!(CENTRIFUGE_POWERED_PROCESSING_TIME, 100);
+        assert_eq!(HIVE_TICK_RATE, 1200);
+        assert_eq!(TIME_IN_HIVE, 3600);
+        assert_eq!(CENTRIFUGE_PROCESSING_TIME, 240);
+        assert_eq!(CENTRIFUGE_POWERED_PROCESSING_TIME, 80);
         assert_eq!(CENTRIFUGE_POWER_USE, 10);
-        assert_eq!(INCUBATOR_PROCESSING_TIME, 3600);
+        assert_eq!(INCUBATOR_PROCESSING_TIME, 2400);
         assert_eq!(INCUBATOR_TREAT_USE, 20);
-        assert_eq!(BREEDING_CHAMBER_PROCESSING_TIME, 6000);
+        assert_eq!(BREEDING_CHAMBER_PROCESSING_TIME, 4000);
         assert_eq!(BREEDING_CHAMBER_POWER_USE, 50);
-        assert_eq!(GENERATOR_POWER_GEN, 60);
+        assert_eq!(GENERATOR_POWER_GEN, 80);
         assert_eq!(GENERATOR_HONEY_USE, 2);
+        assert_eq!(LEASHED_TICKS, 1200);
+        assert_eq!(EFFECT_TICKS, 2400);
+        assert_eq!(TYPE_GENE_PURITY, 35);
         assert_eq!(GENE_INDEXER_SLOTS, 104);
     }
 
@@ -228,8 +236,8 @@ mod tests {
             "apiaryworks:upgrade_time",
         ]);
         assert!(upg.simulator && upg.block);
-        assert!((upg.productivity_multiplier() - 2.6).abs() < 0.001);
-        assert_eq!(upg.apply_time_bonus(TIME_IN_HIVE), 3360);
+        assert!((upg.productivity_multiplier() - 2.8).abs() < 0.001);
+        assert_eq!(upg.apply_time_bonus(TIME_IN_HIVE), 2160);
 
         let mut hive = BeehiveState::default();
         assert!(hive.add_bee(StoredBee::new("iron", BeeGenes::default())));
@@ -239,7 +247,7 @@ mod tests {
         hive.expanded = true;
         assert!(hive.add_bee(StoredBee::new("coal", BeeGenes::default())));
 
-        let produced = hive.step(3360, &upg);
+        let produced = hive.step(2160, &upg);
         assert_eq!(produced.len(), 4);
         assert_eq!(hive.honey_mb, 200);
         assert_eq!(hive.total_cycles, 4);
@@ -252,14 +260,14 @@ mod tests {
         assert_eq!(generator.receive_fluid(1000), 1000);
         assert!(generator.step_generator(10, &upg));
         assert_eq!(generator.fluid_mb, 980);
-        assert_eq!(generator.energy, 600);
+        assert_eq!(generator.energy, 800);
 
         let mut cent = EnergyFluidState::new(POWERED_CENTRIFUGE_ENERGY_CAPACITY, CENTRIFUGE_FLUID_CAPACITY, CENTRIFUGE_POWERED_PROCESSING_TIME);
-        assert_eq!(cent.receive_energy(generator.extract_energy(600)), 600);
-        assert!(!cent.step_processor(50, CENTRIFUGE_POWERED_PROCESSING_TIME, CENTRIFUGE_POWER_USE, &upg));
-        assert_eq!(cent.energy, 100);
+        assert_eq!(cent.receive_energy(generator.extract_energy(800)), 800);
+        assert!(!cent.step_processor(40, CENTRIFUGE_POWERED_PROCESSING_TIME, CENTRIFUGE_POWER_USE, &upg));
+        assert_eq!(cent.energy, 400);
         assert!(cent.receive_energy(1000) == 1000);
-        assert!(cent.step_processor(50, CENTRIFUGE_POWERED_PROCESSING_TIME, CENTRIFUGE_POWER_USE, &upg));
+        assert!(cent.step_processor(40, CENTRIFUGE_POWERED_PROCESSING_TIME, CENTRIFUGE_POWER_USE, &upg));
         assert_eq!(cent.progress, 0);
     }
 

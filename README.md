@@ -10,13 +10,13 @@
 
 - **88 blocks**: 11 wood-variant advanced beehives, 2 special hives (`bamboo_hive`, `dragon_egg_hive`), 26 biome nest blocks, 12 processing machines (`centrifuge`, `powered_centrifuge`, `heated_centrifuge`, `bottler`, `breeding_chamber`, `incubator`, `gene_indexer`, `catcher`, `honey_generator`, `feeder`, `cryo_stasis`, `jar_oak`), and utility/comb/petrified honey blocks.
 - **66 items (including 17 upgrades)**: Bee cages, honey treats, gene samples, tools, spawn eggs, and speed/productivity/block/range/simulation/filter upgrades.
-- **432 configurable bee species** (`59` active by default) + **23 fixed bees** (9 hive bees + 13 solitary bees + bumble bee / variants).
-- **104-slot Gene Indexer** and **12 custom machine/hive menus** with **160 recipes**.
+- **48 original/curated configurable bee species** (all active by default: 20 vanilla resource bees + 28 original ApiaryWorks species) + **23 fixed bees** (9 hive bees + 13 solitary bees + bumble bee / variants).
+- **104-slot Gene Indexer** and **12 custom machine/hive menus** with **160 recipes** (`71` hive produce, `49` centrifuge, `32` breeding, `24` conversion, `10` block conversion, `6` item conversion, `5` bottler, `26` spawning).
 - **ApiaryWorks Almanac** in-game guide (`/aw guide`).
 - **27 worldgen nest feature definitions** (`27` configured features, `25` placed features).
 - **Autonomous bee & `bee_bomb` AI** with entity tick behavior.
 - **100% original procedural artwork**: custom 256×256 RGBA icon (`mod/icon.png` via `scripts/generate_icon.py`) and **182 original `aw_*.png` textures** (`70,586 bytes` total, generated from scratch via `scripts/generate_original_assets.py` using Pillow only).
-- **Package & Tests**: `apiaryworks.hmod` (`4,850,787 bytes`, Horizon `api = "0.2"` WASM); `apiaryworks-core` workspace tests passing (`6/6`).
+- **Package & Tests**: `apiaryworks.hmod` (`4,757,494 bytes`, Horizon `api = "0.2"` WASM); `apiaryworks-core` workspace tests passing (`6/6`).
 
 ### Inspiration & Credits
 
@@ -88,8 +88,8 @@ cargo-horizon-mod check target/horizon-mod/apiaryworks.hmod --json
 
 **ApiaryWorks** (`v0.1.0`) é um mod clean-room de apicultura automatizada e produção de recursos para a engine **Horizon** (`api = "0.2"`, compatível com WASM), inspirado em Productive Bees e com **arte procedural 100% original** em **Royal Teal & Copper-Amber**.
 
-- **88 blocos**, **66 itens** (incluindo **17 upgrades**), **432 abelhas configuráveis** (**59 ativas** por padrão) + **23 fixas**.
-- **Gene Indexer** de 104 slots, **12 menus**, **160 receitas**, guia **ApiaryWorks Almanac** (`/aw guide`) e **27 definições de ninhos de worldgen**.
+- **88 blocos**, **66 itens** (incluindo **17 upgrades**), **48 abelhas configuráveis originais** (todas ativas por padrão: 20 de recursos vanilla + 28 espécies originais ApiaryWorks) + **23 fixas**.
+- **Gene Indexer** de 104 slots, **12 menus**, **160 receitas** (`71` produção em colmeia, `49` centrífuga, `32` cruzamento, `24` conversão), guia **ApiaryWorks Almanac** (`/aw guide`) e **27 definições de ninhos de worldgen**.
 - **182 texturas originais `aw_*.png`** geradas por código (`scripts/generate_original_assets.py`).
 - **IA autônoma de abelhas e `bee_bomb`**.
 - **Nota de compatibilidade WASM**: em builds WASM (`api = "0.2"`), `register_feature_type` (exclusivo de builds nativas) é protegido com um no-op seguro; os JSONs de worldgen continuam empacotados no `.hmod`.
