@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "S",
+    "C"
+  ],
+  "key": {
+    "S": "minecraft:smooth_stone_slab",
+    "C": "minecraft:chest"
+  },
+  "result": {
+    "id": "apiaryworks:feeder"
+  }
+}

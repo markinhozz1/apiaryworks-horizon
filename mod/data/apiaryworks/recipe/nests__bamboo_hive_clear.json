@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "apiaryworks:bamboo_hive"
+  ],
+  "result": {
+    "id": "apiaryworks:bamboo_hive"
+  }
+}

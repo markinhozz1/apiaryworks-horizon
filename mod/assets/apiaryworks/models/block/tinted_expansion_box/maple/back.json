@@ -1,0 +1,9 @@
+{
+  "parent": "apiaryworks:block/tinted_expansion_box/maple/small",
+  "textures": {
+    "bottom": "apiaryworks:block/advanced_beehive/tinted/maple/end_front",
+    "east": "apiaryworks:block/advanced_beehive/tinted/maple/side_right",
+    "top": "apiaryworks:block/advanced_beehive/tinted/maple/end_back",
+    "west": "apiaryworks:block/advanced_beehive/tinted/maple/side_left"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "parent": "apiaryworks:block/tinted_expansion_box/base",
+  "textures": {
+    "bottom": "apiaryworks:block/advanced_beehive/tinted/oak/end",
+    "top": "apiaryworks:block/advanced_beehive/tinted/oak/end",
+    "front": "apiaryworks:block/advanced_beehive/tinted/oak/side",
+    "back": "apiaryworks:block/advanced_beehive/tinted/oak/side",
+    "east": "apiaryworks:block/advanced_beehive/tinted/oak/side",
+    "west": "apiaryworks:block/advanced_beehive/tinted/oak/side",
+    "front_overlay": "apiaryworks:block/advanced_beehive/tinted/oak/side_overlay",
+    "back_overlay": "apiaryworks:block/advanced_beehive/tinted/oak/side_overlay",
+    "east_overlay": "apiaryworks:block/advanced_beehive/tinted/oak/side_overlay",
+    "west_overlay": "apiaryworks:block/advanced_beehive/tinted/oak/side_overlay"
+  }
+}

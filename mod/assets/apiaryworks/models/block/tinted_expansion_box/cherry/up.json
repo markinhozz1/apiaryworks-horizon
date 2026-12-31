@@ -1,0 +1,9 @@
+{
+  "parent": "apiaryworks:block/tinted_expansion_box/cherry/small",
+  "textures": {
+    "back": "apiaryworks:block/advanced_beehive/tinted/cherry/side_down",
+    "east": "apiaryworks:block/advanced_beehive/tinted/cherry/side_down",
+    "front": "apiaryworks:block/advanced_beehive/tinted/cherry/side_down",
+    "west": "apiaryworks:block/advanced_beehive/tinted/cherry/side_down"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IDI",
+    "IHI",
+    "III"
+  ],
+  "key": {
+    "H": "apiaryworks:upgrade_child",
+    "I": "minecraft:iron_ingot",
+    "D": "minecraft:rose_bush"
+  },
+  "result": {
+    "id": "apiaryworks:breeding_chamber"
+  }
+}

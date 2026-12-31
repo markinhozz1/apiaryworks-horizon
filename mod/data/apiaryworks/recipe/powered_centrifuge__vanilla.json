@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RCR"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "C": "apiaryworks:centrifuge"
+  },
+  "result": {
+    "id": "apiaryworks:powered_centrifuge"
+  }
+}

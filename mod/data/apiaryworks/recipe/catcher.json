@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IGI",
+    "IDI",
+    "III"
+  ],
+  "key": {
+    "G": "minecraft:dirt",
+    "I": "minecraft:iron_ingot",
+    "D": "minecraft:dispenser"
+  },
+  "result": {
+    "id": "apiaryworks:catcher"
+  }
+}

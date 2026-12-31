@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "UHU",
+    "SBS",
+    "UHU"
+  ],
+  "key": {
+    "B": "apiaryworks:upgrade_base",
+    "H": "minecraft:heart_of_the_sea",
+    "S": "minecraft:nether_star",
+    "U": "apiaryworks:upgrade_time"
+  },
+  "result": {
+    "id": "apiaryworks:upgrade_time_2"
+  }
+}

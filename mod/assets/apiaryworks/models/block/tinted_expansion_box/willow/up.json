@@ -1,0 +1,9 @@
+{
+  "parent": "apiaryworks:block/tinted_expansion_box/willow/small",
+  "textures": {
+    "back": "apiaryworks:block/advanced_beehive/tinted/willow/side_down",
+    "east": "apiaryworks:block/advanced_beehive/tinted/willow/side_down",
+    "front": "apiaryworks:block/advanced_beehive/tinted/willow/side_down",
+    "west": "apiaryworks:block/advanced_beehive/tinted/willow/side_down"
+  }
+}

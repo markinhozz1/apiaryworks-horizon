@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "apiaryworks:comb_milky"
+  ],
+  "result": {
+    "id": "apiaryworks:honeycomb_milky",
+    "count": 4
+  }
+}

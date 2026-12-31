@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CHC",
+    "SBS",
+    "CHC"
+  ],
+  "key": {
+    "B": "apiaryworks:upgrade_base",
+    "S": "minecraft:diamond_sword",
+    "H": "minecraft:honey_bottle",
+    "C": "minecraft:honeycomb_block"
+  },
+  "result": {
+    "id": "apiaryworks:upgrade_gene_sampler"
+  }
+}

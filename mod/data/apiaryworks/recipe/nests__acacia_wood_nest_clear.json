@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "apiaryworks:acacia_wood_nest"
+  ],
+  "result": {
+    "id": "apiaryworks:acacia_wood_nest"
+  }
+}

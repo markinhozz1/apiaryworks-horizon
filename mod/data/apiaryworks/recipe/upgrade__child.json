@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CHC",
+    "HBH",
+    "CHC"
+  ],
+  "key": {
+    "B": "apiaryworks:upgrade_base",
+    "H": "#minecraft:flowers",
+    "C": "minecraft:honeycomb_block"
+  },
+  "result": {
+    "id": "apiaryworks:upgrade_child"
+  }
+}

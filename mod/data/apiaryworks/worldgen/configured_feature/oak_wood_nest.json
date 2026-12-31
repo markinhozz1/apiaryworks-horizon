@@ -1,0 +1,16 @@
+{
+  "type": "apiaryworks:oak_wood_nest",
+  "config": {
+    "targets": [
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:oak_log"
+        },
+        "state": {
+          "Name": "apiaryworks:oak_wood_nest"
+        }
+      }
+    ]
+  }
+}

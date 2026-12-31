@@ -1,0 +1,88 @@
+{
+    "variants": {
+        "axis=y,facing=north": {
+            "model": "apiaryworks:block/nest/cherry_wood_nest",
+            "y": 270
+        },
+        "axis=y,facing=east": {
+            "model": "apiaryworks:block/nest/cherry_wood_nest"
+        },
+        "axis=y,facing=south": {
+            "model": "apiaryworks:block/nest/cherry_wood_nest",
+            "y": 90
+        },
+        "axis=y,facing=west": {
+            "model": "apiaryworks:block/nest/cherry_wood_nest",
+            "y": 180
+        },
+        "axis=y,facing=up": {
+            "model": "apiaryworks:block/nest/cherry_wood_nest",
+            "y": 270
+        },
+        "axis=y,facing=down": {
+            "model": "apiaryworks:block/nest/cherry_wood_nest",
+            "y": 270
+        },
+        "axis=z,facing=east": {
+            "model": "apiaryworks:block/nest/cherry_wood_nest",
+            "x": 90
+        },
+        "axis=z,facing=west": {
+            "model": "apiaryworks:block/nest/cherry_wood_nest",
+            "x": 90,
+            "y": 180
+        },
+        "axis=z,facing=north": {
+            "model": "apiaryworks:block/nest/cherry_wood_nest",
+            "x": 90
+        },
+        "axis=z,facing=south": {
+            "model": "apiaryworks:block/nest/cherry_wood_nest",
+            "x": 90
+        },
+        "axis=x,facing=north": {
+            "model": "apiaryworks:block/nest/cherry_wood_nest",
+            "x": 90,
+            "y": 90,
+            "z": 90
+        },
+        "axis=x,facing=south": {
+            "model": "apiaryworks:block/nest/cherry_wood_nest",
+            "x": 90,
+            "y": 270,
+            "z": 90
+        },
+        "axis=x,facing=east": {
+            "model": "apiaryworks:block/nest/cherry_wood_nest",
+            "x": 90,
+            "y": 90,
+            "z": 90
+        },
+        "axis=x,facing=west": {
+            "model": "apiaryworks:block/nest/cherry_wood_nest",
+            "x": 90,
+            "y": 90,
+            "z": 90
+        },
+        "axis=z,facing=up": {
+            "model": "apiaryworks:block/nest/cherry_wood_nest",
+            "x": 90
+        },
+        "axis=z,facing=down": {
+            "model": "apiaryworks:block/nest/cherry_wood_nest",
+            "x": 90
+        },
+        "axis=x,facing=up": {
+            "model": "apiaryworks:block/nest/cherry_wood_nest",
+            "x": 90,
+            "y": 90,
+            "z": 90
+        },
+        "axis=x,facing=down": {
+            "model": "apiaryworks:block/nest/cherry_wood_nest",
+            "x": 90,
+            "y": 90,
+            "z": 90
+        }
+    }
+}

@@ -1,0 +1,52 @@
+{
+  "textures_dir": "mod/assets/apiaryworks/textures",
+  "source_dir": "<PB_SOURCE_TEXTURES>",
+  "dry_run": false,
+  "total_count": 1838,
+  "visible_count": 1837,
+  "changed_count": 1837,
+  "changed_pct_of_visible": 100.0,
+  "changed_pct_of_total": 99.95,
+  "skipped_transparent": [
+    "block/empty.png"
+  ],
+  "unchanged_visible": [],
+  "mcmeta_count": 5,
+  "by_category": {
+    "entity_bee": {
+      "count": 1047,
+      "changed": 1047,
+      "mean_abs_rgb_diff": 6.67
+    },
+    "gui": {
+      "count": 36,
+      "changed": 36,
+      "mean_abs_rgb_diff": 4.3
+    },
+    "hives_nests_wood": {
+      "count": 588,
+      "changed": 588,
+      "mean_abs_rgb_diff": 6.3
+    },
+    "honey_comb_wax": {
+      "count": 88,
+      "changed": 88,
+      "mean_abs_rgb_diff": 11.72
+    },
+    "items": {
+      "count": 42,
+      "changed": 42,
+      "mean_abs_rgb_diff": 10.46
+    },
+    "machines": {
+      "count": 19,
+      "changed": 19,
+      "mean_abs_rgb_diff": 14.72
+    },
+    "upgrades": {
+      "count": 17,
+      "changed": 17,
+      "mean_abs_rgb_diff": 18.49
+    }
+  }
+}

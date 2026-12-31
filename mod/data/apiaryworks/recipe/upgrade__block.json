@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CWC",
+    "FBF",
+    "CWC"
+  ],
+  "key": {
+    "B": "apiaryworks:upgrade_productivity_2",
+    "C": "apiaryworks:draconic_dust",
+    "W": "apiaryworks:wax_block",
+    "F": "minecraft:item_frame"
+  },
+  "result": {
+    "id": "apiaryworks:upgrade_block"
+  }
+}

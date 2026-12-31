@@ -1,0 +1,8 @@
+[package]
+name = "productivebees-core"
+version = "13.13.0"
+edition = "2024"
+publish = false
+
+[lib]
+path = "src/lib.rs"

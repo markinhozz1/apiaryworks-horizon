@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "hives",
+  "key": {
+    "C": "minecraft:honeycomb",
+    "F": "#c:campfires",
+    "H": "#c:hives",
+    "S": "#c:tools/shear",
+    "W": "minecraft:acacia_planks"
+  },
+  "pattern": [
+    "WWW",
+    "CHC",
+    "FWS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "apiaryworks:advanced_acacia_beehive"
+  }
+}

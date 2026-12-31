@@ -1,0 +1,9 @@
+{
+  "parent": "apiaryworks:block/tinted_hive/yucca/small_honey",
+  "textures": {
+    "back": "apiaryworks:block/advanced_beehive/tinted/yucca/side_right",
+    "bottom": "apiaryworks:block/advanced_beehive/tinted/yucca/end_right",
+    "front": "apiaryworks:block/advanced_beehive/tinted/yucca/front_left",
+    "top": "apiaryworks:block/advanced_beehive/tinted/yucca/end_right"
+  }
+}

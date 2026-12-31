@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WWW",
+    "WWW",
+    "WWW"
+  ],
+  "key": {
+    "W": "#c:waxes"
+  },
+  "result": {
+    "id": "apiaryworks:wax_block"
+  }
+}

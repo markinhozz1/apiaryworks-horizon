@@ -1,0 +1,9 @@
+{
+  "parent": "apiaryworks:block/tinted_hive/kousa/small_honey",
+  "textures": {
+    "back": "apiaryworks:block/advanced_beehive/tinted/kousa/side_right",
+    "bottom": "apiaryworks:block/advanced_beehive/tinted/kousa/end_right",
+    "front": "apiaryworks:block/advanced_beehive/tinted/kousa/front_left",
+    "top": "apiaryworks:block/advanced_beehive/tinted/kousa/end_right"
+  }
+}

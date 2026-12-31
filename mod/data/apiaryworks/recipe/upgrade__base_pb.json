@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SES",
+    "ETE",
+    "SDS"
+  ],
+  "key": {
+    "E": "minecraft:emerald",
+    "D": "minecraft:diamond",
+    "S": "minecraft:stick",
+    "T": "apiaryworks:honey_treat"
+  },
+  "result": {
+    "id": "apiaryworks:upgrade_base"
+  }
+}

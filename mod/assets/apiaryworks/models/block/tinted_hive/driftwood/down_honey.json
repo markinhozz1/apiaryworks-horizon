@@ -1,0 +1,9 @@
+{
+  "parent": "apiaryworks:block/tinted_hive/driftwood/small_honey",
+  "textures": {
+    "back": "apiaryworks:block/advanced_beehive/tinted/driftwood/side_down",
+    "east": "apiaryworks:block/advanced_beehive/tinted/driftwood/side_down",
+    "front": "apiaryworks:block/advanced_beehive/tinted/driftwood/front_down",
+    "west": "apiaryworks:block/advanced_beehive/tinted/driftwood/side_down"
+  }
+}

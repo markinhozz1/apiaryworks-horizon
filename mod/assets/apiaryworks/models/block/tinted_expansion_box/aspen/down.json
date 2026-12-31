@@ -1,0 +1,9 @@
+{
+  "parent": "apiaryworks:block/tinted_expansion_box/aspen/small",
+  "textures": {
+    "back": "apiaryworks:block/advanced_beehive/tinted/aspen/side_up",
+    "east": "apiaryworks:block/advanced_beehive/tinted/aspen/side_up",
+    "front": "apiaryworks:block/advanced_beehive/tinted/aspen/side_up",
+    "west": "apiaryworks:block/advanced_beehive/tinted/aspen/side_up"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "apiaryworks:block/tinted_hive/grimwood/small_honey",
+  "textures": {
+    "back": "apiaryworks:block/advanced_beehive/tinted/grimwood/side_left",
+    "bottom": "apiaryworks:block/advanced_beehive/tinted/grimwood/end_left",
+    "front": "apiaryworks:block/advanced_beehive/tinted/grimwood/front_right",
+    "top": "apiaryworks:block/advanced_beehive/tinted/grimwood/end_left"
+  }
+}

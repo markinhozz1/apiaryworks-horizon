@@ -1,0 +1,11 @@
+{
+  "parent": "apiaryworks:block/tinted_expansion_box/base",
+  "textures": {
+    "bottom": "apiaryworks:block/advanced_beehive/tinted/warped/end",
+    "top": "apiaryworks:block/advanced_beehive/tinted/warped/end",
+    "front": "apiaryworks:block/advanced_beehive/tinted/warped/side",
+    "back": "apiaryworks:block/advanced_beehive/tinted/warped/side",
+    "east": "apiaryworks:block/advanced_beehive/tinted/warped/side",
+    "west": "apiaryworks:block/advanced_beehive/tinted/warped/side"
+  }
+}

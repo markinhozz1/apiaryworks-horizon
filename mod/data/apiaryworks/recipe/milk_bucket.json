@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "apiaryworks:milk_bottle",
+    "apiaryworks:milk_bottle",
+    "apiaryworks:milk_bottle",
+    "apiaryworks:milk_bottle",
+    "minecraft:bucket"
+  ],
+  "result": {
+    "id": "minecraft:milk_bucket"
+  }
+}

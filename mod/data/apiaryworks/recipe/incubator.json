@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IDI",
+    "IHI",
+    "III"
+  ],
+  "key": {
+    "H": "minecraft:hay_block",
+    "I": "minecraft:iron_ingot",
+    "D": "minecraft:daylight_detector"
+  },
+  "result": {
+    "id": "apiaryworks:incubator"
+  }
+}

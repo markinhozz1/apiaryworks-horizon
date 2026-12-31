@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "G",
+    "C"
+  ],
+  "key": {
+    "G": "minecraft:grindstone",
+    "C": "minecraft:cauldron"
+  },
+  "result": {
+    "id": "apiaryworks:centrifuge"
+  }
+}

@@ -1,0 +1,20 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "apiaryworks:item/honey_treat"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "genetic": 0.5
+            },
+            "model": "apiaryworks:item/honey_treat_type"
+        },
+        {
+            "predicate": {
+                "genetic": 1.0
+            },
+            "model": "apiaryworks:item/honey_treat_genetic"
+        }
+    ]
+}

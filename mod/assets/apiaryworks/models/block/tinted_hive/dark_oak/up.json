@@ -1,0 +1,9 @@
+{
+  "parent": "apiaryworks:block/tinted_hive/dark_oak/small",
+  "textures": {
+    "back": "apiaryworks:block/advanced_beehive/tinted/dark_oak/side_up",
+    "east": "apiaryworks:block/advanced_beehive/tinted/dark_oak/side_up",
+    "front": "apiaryworks:block/advanced_beehive/tinted/dark_oak/front_up",
+    "west": "apiaryworks:block/advanced_beehive/tinted/dark_oak/side_up"
+  }
+}

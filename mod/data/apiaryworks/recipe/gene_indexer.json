@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IDI",
+    "IHI",
+    "III"
+  ],
+  "key": {
+    "H": "minecraft:crafting_table",
+    "I": "minecraft:iron_ingot",
+    "D": "minecraft:comparator"
+  },
+  "result": {
+    "id": "apiaryworks:gene_indexer"
+  }
+}

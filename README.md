@@ -1,0 +1,90 @@
+# ApiaryWorks
+
+> **Status: Beta (`v13.13.0-beta`)** — Automated resource-producing bees, advanced beehives, genetics, upgrades, centrifuges, breeding chambers, incubators, and gene indexers for the **Horizon** engine (`api = "0.2"`, WASM-compatible).
+
+---
+
+## Overview
+
+**ApiaryWorks** brings deep apiculture and automated resource production to Horizon, written in Rust and styled with an original **Royal Teal & Copper-Amber** botanical apiary palette.
+
+- **88 blocks**: 11 wood-variant advanced beehives, 2 special hives (`bamboo_hive`, `dragon_egg_hive`), 26 biome nest blocks, 12 processing machines (`centrifuge`, `powered_centrifuge`, `heated_centrifuge`, `bottler`, `breeding_chamber`, `incubator`, `gene_indexer`, `catcher`, `honey_generator`, `feeder`, `cryo_stasis`, `jar_oak`), and utility/comb/petrified honey blocks.
+- **66 items (including 17 upgrades)**: Bee cages, honey treats, gene samples, tools, spawn eggs, and speed/productivity/block/range/simulation/filter upgrades.
+- **432 configurable bee species** (`59` active by default) + **23 fixed bees** (9 hive bees + 13 solitary bees + bumble bee / variants).
+- **104-slot Gene Indexer** and **12 custom machine/hive menus** with **160 recipes**.
+- **ApiaryWorks Almanac** in-game guide (`/aw guide`).
+- **27 worldgen nest feature definitions** (`27` configured features, `25` placed features).
+- **Autonomous bee & `bee_bomb` AI** with entity tick behavior.
+- **Original Royal Teal & Copper-Amber visual identity**: custom 256×256 RGBA icon (`mod/icon.png`) and **1,838** restyled textures (`1,837/1,837` visible PNGs uniquely transformed; `1` fully transparent `block/empty.png` preserved).
+
+### Status: Beta / Known WASM Limitations
+
+This release targets Horizon **`api = "0.2"`** and ships as a **WASM** `.hmod` (`side = "both"`).
+
+- **Native-only worldgen feature registration**: Horizon's `Registrar::register_feature_type` is only available on native targets. On WASM builds (`#[cfg(target_arch = "wasm32")]`), `worldgen::register` is safely guarded as a no-op while all 27 `worldgen/configured_feature` and 25 `worldgen/placed_feature` JSON definitions remain bundled inside the `.hmod`.
+- Because this build is in **Beta**, please report any gameplay, UI, or compatibility issues via GitHub Issues.
+
+---
+
+## Commands (`/aw`)
+
+| Command | Description |
+| --- | --- |
+| `/aw info` | Show mod summary and version info |
+| `/aw list` | List configurable bees, active count, fixed bees, upgrades, and hives |
+| `/aw upgrades` | List all 17 upgrade items |
+| `/aw nests` | List all nest blocks |
+| `/aw bee <species>` | Inspect a bee species (category, flower, renderer, output) |
+| `/aw give_cage <species>` | Give a bee cage for the specified species |
+| `/aw give_gene <attr> <value> <purity>` | Give a gene sample with the specified attribute, value, and purity |
+| `/aw guide` | Open/give the **ApiaryWorks Almanac** guide |
+
+---
+
+## Installation
+
+1. Download `apiaryworks.hmod` from the [GitHub Releases](https://github.com/markinhozz1/apiaryworks-horizon/releases) page.
+2. Place `apiaryworks.hmod` into your Horizon mods folder:
+   - **Windows**: `%APPDATA%\horizon\horizon-mods\apiaryworks.hmod`
+   - **Linux / macOS**: your Horizon data directory's `horizon-mods/` folder.
+3. Enable it in `horizon-mods.txt` by adding:
+   ```text
+   mod.apiaryworks:true
+   ```
+4. Launch Horizon.
+
+---
+
+## Building from Source
+
+Prerequisites: Rust toolchain and `cargo-horizon-mod`.
+
+```sh
+# Run unit tests for the core crate
+cargo test --workspace
+
+# Build the WASM .hmod package
+cargo-horizon-mod build --wasm
+
+# Validate the built artifact
+cargo-horizon-mod check --json
+```
+
+---
+
+## Resumo em Português (Beta)
+
+**ApiaryWorks** (`v13.13.0-beta`) é um mod de apicultura automatizada e produção de recursos para a engine **Horizon** (`api = "0.2"`, compatível com WASM), com identidade visual original em **Royal Teal & Copper-Amber**.
+
+- **88 blocos**, **66 itens** (incluindo **17 upgrades**), **432 abelhas configuráveis** (**59 ativas** por padrão) + **23 fixas**.
+- **Gene Indexer** de 104 slots, **12 menus**, **160 receitas**, guia **ApiaryWorks Almanac** (`/aw guide`) e **27 definições de ninhos de worldgen**.
+- **IA autônoma de abelhas e `bee_bomb`**.
+- **Nota de compatibilidade WASM**: em builds WASM (`api = "0.2"`), `register_feature_type` (exclusivo de builds nativas) é protegido com um no-op seguro; os JSONs de worldgen continuam empacotados no `.hmod`.
+- **Tradução incluída**: `en_us` e `pt_br`.
+
+---
+
+## License
+
+Licensed under the [MIT License](LICENSE).  
+Copyright (c) 2026 ApiaryWorks.

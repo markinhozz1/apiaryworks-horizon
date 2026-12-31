@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "apiaryworks:dragon_egg_hive"
+  ],
+  "result": {
+    "id": "apiaryworks:dragon_egg_hive"
+  }
+}

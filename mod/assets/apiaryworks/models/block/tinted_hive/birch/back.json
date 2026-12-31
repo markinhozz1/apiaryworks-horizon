@@ -1,0 +1,9 @@
+{
+  "parent": "apiaryworks:block/tinted_hive/birch/small",
+  "textures": {
+    "bottom": "apiaryworks:block/advanced_beehive/tinted/birch/end_back",
+    "east": "apiaryworks:block/advanced_beehive/tinted/birch/side_left",
+    "top": "apiaryworks:block/advanced_beehive/tinted/birch/end_front",
+    "west": "apiaryworks:block/advanced_beehive/tinted/birch/side_right"
+  }
+}

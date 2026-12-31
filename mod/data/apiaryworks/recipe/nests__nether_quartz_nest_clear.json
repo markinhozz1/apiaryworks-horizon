@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "apiaryworks:nether_quartz_nest"
+  ],
+  "result": {
+    "id": "apiaryworks:nether_quartz_nest"
+  }
+}

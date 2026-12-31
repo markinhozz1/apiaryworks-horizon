@@ -1,0 +1,11 @@
+{
+  "parent": "apiaryworks:block/tinted_hive/base",
+  "textures": {
+    "bottom": "apiaryworks:block/advanced_beehive/tinted/maple/end",
+    "top": "apiaryworks:block/advanced_beehive/tinted/maple/end",
+    "front": "apiaryworks:block/advanced_beehive/tinted/maple/front",
+    "back": "apiaryworks:block/advanced_beehive/tinted/maple/side",
+    "east": "apiaryworks:block/advanced_beehive/tinted/maple/side",
+    "west": "apiaryworks:block/advanced_beehive/tinted/maple/side"
+  }
+}

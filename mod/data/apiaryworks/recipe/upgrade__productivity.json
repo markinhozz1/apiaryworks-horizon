@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CHC",
+    "DBD",
+    "CHC"
+  ],
+  "key": {
+    "B": "apiaryworks:upgrade_base",
+    "H": "minecraft:honey_block",
+    "C": "minecraft:honeycomb_block",
+    "D": "apiaryworks:draconic_dust"
+  },
+  "result": {
+    "id": "apiaryworks:upgrade_productivity"
+  }
+}

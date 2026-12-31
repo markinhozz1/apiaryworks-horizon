@@ -1,0 +1,22 @@
+# Rust / Cargo build outputs
+target/
+mod/target/
+
+# Horizon mod SDK & build cache
+mod/.horizon/
+
+# Packaged mod archives (attached to GitHub Releases)
+dist/
+*.hmod
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+
+# Reference archives & logs
+*.jar
+*.log
+
+# Environment & local secrets
+.env
+.env.*

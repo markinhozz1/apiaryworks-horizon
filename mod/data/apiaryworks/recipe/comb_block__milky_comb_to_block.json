@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "HH",
+    "HH"
+  ],
+  "key": {
+    "H": "apiaryworks:honeycomb_milky"
+  },
+  "result": {
+    "id": "apiaryworks:comb_milky"
+  }
+}

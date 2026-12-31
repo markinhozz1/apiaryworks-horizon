@@ -1,0 +1,8 @@
+{
+  "template": "minecraft:beehive",
+  "properties": {
+    "hardness": 2.0,
+    "sounds": "minecraft:oak_planks",
+    "occludes": true
+  }
+}

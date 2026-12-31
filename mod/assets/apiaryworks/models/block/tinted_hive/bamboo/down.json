@@ -1,0 +1,9 @@
+{
+  "parent": "apiaryworks:block/tinted_hive/bamboo/small",
+  "textures": {
+    "back": "apiaryworks:block/advanced_beehive/tinted/bamboo/side_down",
+    "front": "apiaryworks:block/advanced_beehive/tinted/bamboo/front_down",
+    "east": "apiaryworks:block/advanced_beehive/tinted/bamboo/side_down",
+    "west": "apiaryworks:block/advanced_beehive/tinted/bamboo/side_down"
+  }
+}

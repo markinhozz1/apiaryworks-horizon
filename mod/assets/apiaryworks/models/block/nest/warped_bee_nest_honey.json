@@ -1,0 +1,6 @@
+{
+  "parent": "apiaryworks:block/nest/warped_bee_nest",
+  "textures": {
+    "front": "apiaryworks:block/nest/warped_bee_nest_front_honey"
+  }
+}

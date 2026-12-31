@@ -1,0 +1,16 @@
+{
+  "type": "apiaryworks:mangrove_wood_nest",
+  "config": {
+    "targets": [
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:mangrove_log"
+        },
+        "state": {
+          "Name": "apiaryworks:mangrove_wood_nest"
+        }
+      }
+    ]
+  }
+}

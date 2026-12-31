@@ -1,0 +1,10 @@
+{
+    "variants": {
+        "running=false": {
+            "model": "apiaryworks:block/centrifuge/heated_idle"
+        },
+        "running=true": {
+            "model": "apiaryworks:block/centrifuge/heated_running"
+        }
+    }
+}

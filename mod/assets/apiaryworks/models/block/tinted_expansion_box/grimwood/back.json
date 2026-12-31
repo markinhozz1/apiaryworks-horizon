@@ -1,0 +1,9 @@
+{
+  "parent": "apiaryworks:block/tinted_expansion_box/grimwood/small",
+  "textures": {
+    "bottom": "apiaryworks:block/advanced_beehive/tinted/grimwood/end_front",
+    "east": "apiaryworks:block/advanced_beehive/tinted/grimwood/side_right",
+    "top": "apiaryworks:block/advanced_beehive/tinted/grimwood/end_back",
+    "west": "apiaryworks:block/advanced_beehive/tinted/grimwood/side_left"
+  }
+}

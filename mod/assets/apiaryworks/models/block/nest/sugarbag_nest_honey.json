@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "apiaryworks:block/nest/sugarbag_top",
+    "bottom": "apiaryworks:block/nest/sugarbag_bottom",
+    "side": "apiaryworks:block/nest/sugarbag_side",
+    "front": "apiaryworks:block/nest/sugarbag_front_honey",
+    "particle": "apiaryworks:block/nest/sugarbag_side"
+  }
+}

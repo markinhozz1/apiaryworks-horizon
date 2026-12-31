@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "apiaryworks:glowstone_nest"
+  ],
+  "result": {
+    "id": "apiaryworks:glowstone_nest"
+  }
+}

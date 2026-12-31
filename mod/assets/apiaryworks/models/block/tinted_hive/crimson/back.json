@@ -1,0 +1,9 @@
+{
+  "parent": "apiaryworks:block/tinted_hive/crimson/small",
+  "textures": {
+    "bottom": "apiaryworks:block/advanced_beehive/tinted/crimson/end_back",
+    "east": "apiaryworks:block/advanced_beehive/tinted/crimson/side_left",
+    "top": "apiaryworks:block/advanced_beehive/tinted/crimson/end_front",
+    "west": "apiaryworks:block/advanced_beehive/tinted/crimson/side_right"
+  }
+}

@@ -1,0 +1,6 @@
+{
+    "parent": "apiaryworks:block/centrifuge/idle",
+    "textures": {
+        "side": "apiaryworks:block/centrifuge/powered_side"
+    }
+}

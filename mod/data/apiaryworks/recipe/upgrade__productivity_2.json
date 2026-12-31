@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "UHU",
+    "SBS",
+    "UHU"
+  ],
+  "key": {
+    "B": "apiaryworks:upgrade_base",
+    "H": "minecraft:honey_block",
+    "S": "minecraft:nether_star",
+    "U": "apiaryworks:upgrade_productivity"
+  },
+  "result": {
+    "id": "apiaryworks:upgrade_productivity_2"
+  }
+}

@@ -1,0 +1,6 @@
+{
+    "parent": "apiaryworks:item/bee_cage",
+    "textures": {
+        "layer0": "apiaryworks:item/bee_cage/bee_cage_filled"
+    }
+}

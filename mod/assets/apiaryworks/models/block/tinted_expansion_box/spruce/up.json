@@ -1,0 +1,9 @@
+{
+  "parent": "apiaryworks:block/tinted_expansion_box/spruce/small",
+  "textures": {
+    "back": "apiaryworks:block/advanced_beehive/tinted/spruce/side_down",
+    "east": "apiaryworks:block/advanced_beehive/tinted/spruce/side_down",
+    "front": "apiaryworks:block/advanced_beehive/tinted/spruce/side_down",
+    "west": "apiaryworks:block/advanced_beehive/tinted/spruce/side_down"
+  }
+}

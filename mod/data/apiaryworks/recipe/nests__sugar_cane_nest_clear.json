@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "apiaryworks:sugar_cane_nest"
+  ],
+  "result": {
+    "id": "apiaryworks:sugar_cane_nest"
+  }
+}

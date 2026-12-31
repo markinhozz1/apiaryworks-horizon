@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "apiaryworks:petrified_honey",
+    "minecraft:purple_dye"
+  ],
+  "result": {
+    "count": 1,
+    "id": "apiaryworks:purple_petrified_honey"
+  }
+}

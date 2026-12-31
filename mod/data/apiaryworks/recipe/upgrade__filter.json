@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CPC",
+    "RBR",
+    "CWC"
+  ],
+  "key": {
+    "B": "apiaryworks:upgrade_base",
+    "P": "minecraft:comparator",
+    "C": "minecraft:honeycomb_block",
+    "W": "minecraft:writable_book",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "apiaryworks:upgrade_entity_filter"
+  }
+}

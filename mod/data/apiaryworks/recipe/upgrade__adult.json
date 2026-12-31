@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "apiaryworks:upgrade_child"
+  ],
+  "result": {
+    "id": "apiaryworks:upgrade_adult"
+  }
+}

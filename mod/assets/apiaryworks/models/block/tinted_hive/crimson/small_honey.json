@@ -1,0 +1,12 @@
+{
+  "parent": "apiaryworks:block/tinted_hive/base_honey",
+  "textures": {
+    "honey": "apiaryworks:block/advanced_beehive/tinted/crimson/honey",
+    "bottom": "apiaryworks:block/advanced_beehive/tinted/crimson/end",
+    "top": "apiaryworks:block/advanced_beehive/tinted/crimson/end",
+    "front": "apiaryworks:block/advanced_beehive/tinted/crimson/front",
+    "back": "apiaryworks:block/advanced_beehive/tinted/crimson/side",
+    "east": "apiaryworks:block/advanced_beehive/tinted/crimson/side",
+    "west": "apiaryworks:block/advanced_beehive/tinted/crimson/side"
+  }
+}

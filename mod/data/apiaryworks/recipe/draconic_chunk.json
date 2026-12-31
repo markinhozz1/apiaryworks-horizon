@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DDD",
+    "DDD",
+    "DDD"
+  ],
+  "key": {
+    "D": "apiaryworks:draconic_dust"
+  },
+  "result": {
+    "id": "apiaryworks:draconic_chunk"
+  }
+}

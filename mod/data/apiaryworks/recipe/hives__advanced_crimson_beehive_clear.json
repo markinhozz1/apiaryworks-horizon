@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "hives",
+  "ingredients": [
+    "apiaryworks:advanced_crimson_beehive"
+  ],
+  "result": {
+    "count": 1,
+    "id": "apiaryworks:advanced_crimson_beehive"
+  }
+}

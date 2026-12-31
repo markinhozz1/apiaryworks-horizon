@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "apiaryworks:slimy_nest"
+  ],
+  "result": {
+    "id": "apiaryworks:slimy_nest"
+  }
+}

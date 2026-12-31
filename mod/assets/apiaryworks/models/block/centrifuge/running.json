@@ -1,0 +1,6 @@
+{
+    "parent": "apiaryworks:block/centrifuge/idle",
+    "textures": {
+        "grindstone_side": "apiaryworks:block/centrifuge/grindstone_side"
+    }
+}

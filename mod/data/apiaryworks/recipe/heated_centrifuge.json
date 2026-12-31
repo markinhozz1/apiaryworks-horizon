@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "UDU",
+    "CGC"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "C": "minecraft:copper_block",
+    "D": "apiaryworks:inactive_dragon_egg",
+    "U": "apiaryworks:upgrade_time",
+    "G": "apiaryworks:powered_centrifuge"
+  },
+  "result": {
+    "id": "apiaryworks:heated_centrifuge"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "apiaryworks:block/tinted_expansion_box/dead/small",
+  "textures": {
+    "back": "apiaryworks:block/advanced_beehive/tinted/dead/side_right",
+    "bottom": "apiaryworks:block/advanced_beehive/tinted/dead/end_right",
+    "front": "apiaryworks:block/advanced_beehive/tinted/dead/side_left",
+    "top": "apiaryworks:block/advanced_beehive/tinted/dead/end_right"
+  }
+}

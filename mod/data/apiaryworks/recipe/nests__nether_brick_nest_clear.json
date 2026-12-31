@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "apiaryworks:nether_brick_nest"
+  ],
+  "result": {
+    "id": "apiaryworks:nether_brick_nest"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "apiaryworks:coarse_dirt_nest"
+  ],
+  "result": {
+    "id": "apiaryworks:coarse_dirt_nest"
+  }
+}

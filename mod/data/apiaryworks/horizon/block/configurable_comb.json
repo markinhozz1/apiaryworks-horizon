@@ -1,0 +1,8 @@
+{
+  "template": "minecraft:honeycomb_block",
+  "properties": {
+    "hardness": 0.6,
+    "sounds": "minecraft:honeycomb_block",
+    "occludes": true
+  }
+}

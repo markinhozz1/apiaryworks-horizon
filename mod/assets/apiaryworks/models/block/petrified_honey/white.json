@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:block/honey_block",
+  "render_type": "translucent",
+  "textures": {
+    "down": "apiaryworks:block/petrified_honey/white_bottom",
+    "particle": "apiaryworks:block/petrified_honey/white_top",
+    "side": "apiaryworks:block/petrified_honey/white_side",
+    "up": "apiaryworks:block/petrified_honey/white_top"
+  }
+}

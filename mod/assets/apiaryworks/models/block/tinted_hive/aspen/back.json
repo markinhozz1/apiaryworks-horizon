@@ -1,0 +1,11 @@
+{
+  "parent": "apiaryworks:block/tinted_hive/aspen/small",
+  "textures": {
+    "bottom": "apiaryworks:block/advanced_beehive/tinted/aspen/end_back",
+    "east": "apiaryworks:block/advanced_beehive/tinted/aspen/side_left",
+    "top": "apiaryworks:block/advanced_beehive/tinted/aspen/end_front",
+    "west": "apiaryworks:block/advanced_beehive/tinted/aspen/side_right",
+    "bottom_overlay": "apiaryworks:block/advanced_beehive/tinted/aspen/end_back_overlay",
+    "top_overlay": "apiaryworks:block/advanced_beehive/tinted/aspen/end_front_overlay"
+  }
+}

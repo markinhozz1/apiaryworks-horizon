@@ -1,0 +1,16 @@
+{
+  "type": "apiaryworks:end_nest",
+  "config": {
+    "targets": [
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:end_stone"
+        },
+        "state": {
+          "Name": "apiaryworks:end_stone_nest"
+        }
+      }
+    ]
+  }
+}

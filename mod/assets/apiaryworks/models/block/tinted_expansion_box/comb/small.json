@@ -1,0 +1,11 @@
+{
+  "parent": "apiaryworks:block/tinted_expansion_box/base",
+  "textures": {
+    "bottom": "apiaryworks:block/comb/base",
+    "top": "apiaryworks:block/comb/base",
+    "front": "apiaryworks:block/comb/base",
+    "back": "apiaryworks:block/comb/base",
+    "east": "apiaryworks:block/comb/base",
+    "west": "apiaryworks:block/comb/base"
+  }
+}

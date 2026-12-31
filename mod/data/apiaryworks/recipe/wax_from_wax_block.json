@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "apiaryworks:wax_block"
+  ],
+  "result": {
+    "id": "apiaryworks:wax",
+    "count": 9
+  }
+}

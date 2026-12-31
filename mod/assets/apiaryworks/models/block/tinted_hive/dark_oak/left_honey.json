@@ -1,0 +1,13 @@
+{
+  "parent": "apiaryworks:block/tinted_hive/dark_oak/small_honey",
+  "textures": {
+    "back": "apiaryworks:block/advanced_beehive/tinted/dark_oak/side_left",
+    "bottom": "apiaryworks:block/advanced_beehive/tinted/dark_oak/end_left",
+    "east": "apiaryworks:block/advanced_beehive/tinted/dark_oak/side",
+    "front": "apiaryworks:block/advanced_beehive/tinted/dark_oak/front_right",
+    "top": "apiaryworks:block/advanced_beehive/tinted/dark_oak/end_left",
+    "west": "apiaryworks:block/advanced_beehive/tinted/dark_oak/side",
+    "bottom_overlay": "apiaryworks:block/advanced_beehive/tinted/dark_oak/end_right_overlay",
+    "top_overlay": "apiaryworks:block/advanced_beehive/tinted/dark_oak/end_left_overlay"
+  }
+}

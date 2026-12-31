@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "apiaryworks:bee_bomb"
+  ],
+  "result": {
+    "id": "apiaryworks:bee_bomb_angry"
+  }
+}

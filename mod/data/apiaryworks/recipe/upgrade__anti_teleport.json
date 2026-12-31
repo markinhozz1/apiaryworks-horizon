@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CEC",
+    "EBE",
+    "CEC"
+  ],
+  "key": {
+    "B": "apiaryworks:upgrade_base",
+    "E": "minecraft:ender_pearl",
+    "C": "minecraft:honeycomb_block"
+  },
+  "result": {
+    "id": "apiaryworks:upgrade_anti_teleport"
+  }
+}

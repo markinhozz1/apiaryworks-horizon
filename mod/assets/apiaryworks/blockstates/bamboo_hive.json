@@ -1,0 +1,16 @@
+{
+    "variants": {
+        "axis=y": {
+            "model": "apiaryworks:block/bamboo_hive"
+        },
+        "axis=z": {
+            "model": "apiaryworks:block/bamboo_hive",
+            "x": 90
+        },
+        "axis=x": {
+            "model": "apiaryworks:block/bamboo_hive",
+            "x": 90,
+            "y": 90
+        }
+    }
+}

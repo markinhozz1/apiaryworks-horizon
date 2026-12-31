@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WHW"
+  ],
+  "key": {
+    "W": "#minecraft:logs_that_burn",
+    "H": "minecraft:honey_block"
+  },
+  "result": {
+    "id": "apiaryworks:bee_cage",
+    "count": 16
+  }
+}

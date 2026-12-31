@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "apiaryworks:honey_bucket"
+  ],
+  "result": {
+    "id": "minecraft:honey_block"
+  }
+}

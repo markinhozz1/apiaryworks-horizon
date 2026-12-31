@@ -1,0 +1,9 @@
+{
+  "parent": "apiaryworks:block/tinted_expansion_box/rosewood/small",
+  "textures": {
+    "back": "apiaryworks:block/advanced_beehive/tinted/rosewood/side_right",
+    "bottom": "apiaryworks:block/advanced_beehive/tinted/rosewood/end_right",
+    "front": "apiaryworks:block/advanced_beehive/tinted/rosewood/side_left",
+    "top": "apiaryworks:block/advanced_beehive/tinted/rosewood/end_right"
+  }
+}

@@ -1,0 +1,6 @@
+{
+    "parent": "apiaryworks:block/centrifuge/running",
+    "textures": {
+        "side": "apiaryworks:block/centrifuge/powered_side"
+    }
+}

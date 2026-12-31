@@ -1,0 +1,9 @@
+{
+  "parent": "apiaryworks:block/tinted_expansion_box/magic/small",
+  "textures": {
+    "back": "apiaryworks:block/advanced_beehive/tinted/magic/side_left",
+    "bottom": "apiaryworks:block/advanced_beehive/tinted/magic/end_left",
+    "front": "apiaryworks:block/advanced_beehive/tinted/magic/side_right",
+    "top": "apiaryworks:block/advanced_beehive/tinted/magic/end_left"
+  }
+}

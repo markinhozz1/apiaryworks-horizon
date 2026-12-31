@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DDD",
+    "DDD",
+    "DDD"
+  ],
+  "key": {
+    "D": "apiaryworks:obsidian_shard"
+  },
+  "result": {
+    "id": "minecraft:obsidian"
+  }
+}

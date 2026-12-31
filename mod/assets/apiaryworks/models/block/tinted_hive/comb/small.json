@@ -1,0 +1,11 @@
+{
+  "parent": "apiaryworks:block/tinted_hive/base",
+  "textures": {
+    "bottom": "apiaryworks:block/comb/base",
+    "top": "apiaryworks:block/comb/base",
+    "front": "apiaryworks:block/advanced_beehive/tinted/comb/front",
+    "back": "apiaryworks:block/comb/base",
+    "east": "apiaryworks:block/comb/base",
+    "west": "apiaryworks:block/comb/base"
+  }
+}

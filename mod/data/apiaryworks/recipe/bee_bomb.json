@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GCP"
+  ],
+  "key": {
+    "G": "minecraft:glass_bottle",
+    "C": "apiaryworks:bee_cage",
+    "P": "minecraft:gunpowder"
+  },
+  "result": {
+    "id": "apiaryworks:bee_bomb"
+  }
+}

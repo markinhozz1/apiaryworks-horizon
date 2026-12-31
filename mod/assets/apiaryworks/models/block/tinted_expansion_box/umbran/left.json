@@ -1,0 +1,9 @@
+{
+  "parent": "apiaryworks:block/tinted_expansion_box/umbran/small",
+  "textures": {
+    "back": "apiaryworks:block/advanced_beehive/tinted/umbran/side_right",
+    "bottom": "apiaryworks:block/advanced_beehive/tinted/umbran/end_right",
+    "front": "apiaryworks:block/advanced_beehive/tinted/umbran/side_left",
+    "top": "apiaryworks:block/advanced_beehive/tinted/umbran/end_right"
+  }
+}

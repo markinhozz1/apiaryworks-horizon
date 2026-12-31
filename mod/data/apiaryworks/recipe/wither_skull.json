@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DDD",
+    "DDD",
+    "DDD"
+  ],
+  "key": {
+    "D": "apiaryworks:wither_skull_chip"
+  },
+  "result": {
+    "id": "minecraft:wither_skeleton_skull"
+  }
+}

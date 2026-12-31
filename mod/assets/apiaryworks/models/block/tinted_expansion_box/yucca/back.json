@@ -1,0 +1,9 @@
+{
+  "parent": "apiaryworks:block/tinted_expansion_box/yucca/small",
+  "textures": {
+    "bottom": "apiaryworks:block/advanced_beehive/tinted/yucca/end_front",
+    "east": "apiaryworks:block/advanced_beehive/tinted/yucca/side_right",
+    "top": "apiaryworks:block/advanced_beehive/tinted/yucca/end_back",
+    "west": "apiaryworks:block/advanced_beehive/tinted/yucca/side_left"
+  }
+}

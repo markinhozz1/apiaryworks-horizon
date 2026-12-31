@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CEC",
+    "ABA",
+    "CAC"
+  ],
+  "key": {
+    "B": "apiaryworks:upgrade_anti_teleport",
+    "E": "minecraft:ender_pearl",
+    "A": "minecraft:blaze_rod",
+    "C": "minecraft:honeycomb_block"
+  },
+  "result": {
+    "id": "apiaryworks:upgrade_simulator"
+  }
+}

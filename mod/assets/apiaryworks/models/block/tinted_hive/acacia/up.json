@@ -1,0 +1,9 @@
+{
+  "parent": "apiaryworks:block/tinted_hive/acacia/small",
+  "textures": {
+    "back": "apiaryworks:block/advanced_beehive/tinted/acacia/side_up",
+    "east": "apiaryworks:block/advanced_beehive/tinted/acacia/side_up",
+    "front": "apiaryworks:block/advanced_beehive/tinted/acacia/front_up",
+    "west": "apiaryworks:block/advanced_beehive/tinted/acacia/side_up"
+  }
+}

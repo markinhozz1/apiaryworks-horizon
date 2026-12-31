@@ -1,0 +1,9 @@
+{
+  "parent": "apiaryworks:block/tinted_hive/redwood/small",
+  "textures": {
+    "bottom": "apiaryworks:block/advanced_beehive/tinted/redwood/end_back",
+    "east": "apiaryworks:block/advanced_beehive/tinted/redwood/side_left",
+    "top": "apiaryworks:block/advanced_beehive/tinted/redwood/end_front",
+    "west": "apiaryworks:block/advanced_beehive/tinted/redwood/side_right"
+  }
+}

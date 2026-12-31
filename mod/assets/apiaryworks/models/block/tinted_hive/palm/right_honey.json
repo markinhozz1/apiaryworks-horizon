@@ -1,0 +1,9 @@
+{
+  "parent": "apiaryworks:block/tinted_hive/palm/small_honey",
+  "textures": {
+    "back": "apiaryworks:block/advanced_beehive/tinted/palm/side_right",
+    "bottom": "apiaryworks:block/advanced_beehive/tinted/palm/end_right",
+    "front": "apiaryworks:block/advanced_beehive/tinted/palm/front_left",
+    "top": "apiaryworks:block/advanced_beehive/tinted/palm/end_right"
+  }
+}

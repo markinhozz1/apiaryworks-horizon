@@ -1,0 +1,11 @@
+{
+  "parent": "apiaryworks:block/tinted_expansion_box/base",
+  "textures": {
+    "bottom": "apiaryworks:block/advanced_beehive/tinted/redwood/end",
+    "top": "apiaryworks:block/advanced_beehive/tinted/redwood/end",
+    "front": "apiaryworks:block/advanced_beehive/tinted/redwood/side",
+    "back": "apiaryworks:block/advanced_beehive/tinted/redwood/side",
+    "east": "apiaryworks:block/advanced_beehive/tinted/redwood/side",
+    "west": "apiaryworks:block/advanced_beehive/tinted/redwood/side"
+  }
+}

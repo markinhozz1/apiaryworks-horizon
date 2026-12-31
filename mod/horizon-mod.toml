@@ -1,0 +1,12 @@
+id = "apiaryworks"
+name = "ApiaryWorks"
+version = "13.13.0"
+description = "ApiaryWorks: automated resource-producing bees, advanced beehives, genetics, upgrades, centrifuges, breeding chambers, incubators, and gene indexers."
+authors = ["ApiaryWorks"]
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "7964738edc9aa031e5c15ea683f36ede5da1a959260a96fb605b1cf391a770b5bd81901b9b9c37a9512025826fbb6f235717319892d78aab95a62d936a355f7c"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
