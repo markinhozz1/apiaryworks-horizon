@@ -16,6 +16,15 @@
 - **27 worldgen nest feature definitions** (`27` configured features, `25` placed features).
 - **Autonomous bee & `bee_bomb` AI** with entity tick behavior.
 - **100% original procedural artwork**: custom 256×256 RGBA icon (`mod/icon.png` via `scripts/generate_icon.py`) and **182 original `aw_*.png` textures** (`70,586 bytes` total, generated from scratch via `scripts/generate_original_assets.py` using Pillow only).
+- **Package & Tests**: `apiaryworks.hmod` (`4,850,787 bytes`, Horizon `api = "0.2"` WASM); `apiaryworks-core` workspace tests passing (`6/6`).
+
+### Inspiration & Credits
+
+ApiaryWorks is inspired by the gameplay design of:
+- **[Productive Bees](https://modrinth.com/mod/productivebees)** by LobsterJonn / JDKDigital
+- **[ProductiveLib](https://github.com/JDKDigital/productivelib)** by JDKDigital
+
+**Clean-room notice**: ApiaryWorks is an independent clean-room Rust/WASM implementation written for Horizon. All **182 `aw_*.png` textures**, models, and icon (`mod/icon.png`) are **100% scratch-drawn procedurally** — no copied or recolored assets and no translated code from Productive Bees or ProductiveLib are included.
 
 ### Status: Beta / Known WASM Limitations
 
